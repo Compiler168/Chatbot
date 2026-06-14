@@ -359,6 +359,6 @@ This project is built for the **University of Layyah**.
 
 **Built with ❤️ for the University of Layyah**
 
-*Powered by Google Gemini AI, ChromaDB, and FastAPI*
+*Majid Iqbal*
 
 </div>
