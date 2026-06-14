@@ -1,0 +1,1119 @@
+{
+  "university_profile": {
+    "name": "University of Layyah",
+    "short_name": "UL",
+    "tagline": "A Place of Innovation, Growth & Excellence",
+    "location": "Katchehry Road, Layyah, Punjab, Pakistan",
+    "phone": "+920606920247",
+    "email": "info@ul.edu.pk",
+    "website": "https://ul.edu.pk",
+    "vice_chancellor": "Prof. Dr. Muhammad Zubair Abu Bakar",
+    "registrar": "Dr. Azhar A Khan",
+    "total_faculties": 5,
+    "total_departments": 21,
+    "total_programs": 54,
+    "total_students": 5462,
+    "key_stats": {
+      "faculties": 5,
+      "departments": 21,
+      "programs": 54,
+      "students": 5462
+    },
+    "vc_message": "It is indeed an honor for me to be the Vice Chancellor of the University of Layyah (UL), Layyah. It was my passion to lead an institute of higher learning engaged in enlightening the youth to have a well-lived life alongwith opportunities for entrepreneurship and employment. I will try to contribute all my efforts to make this University the best one by enabling students and faculty through modern teaching methods, practical education & collaborative research across the spectrum of challenges and opportunities prevailing over the globe. I welcome you to learn, explore and grow with the latest, updated and sustainability-oriented knowledge and skills to meet the competitive challenges of this modern era. I wish you a successful and promising educational journey with UL open to all genders and the students of all areas!",
+    "facilities_summary": [
+      "Medical Facility",
+      "Library Facility",
+      "Transport Facility",
+      "Scholarship Facility"
+    ]
+  },
+
+  "faculties": [
+    {
+      "id": "fac_computing_engineering",
+      "name": "Faculty of Computing & Engineering",
+      "departments": [
+        {
+          "id": "dept_computer_engineering",
+          "name": "Department of Computer Engineering",
+          "programs": []
+        },
+        {
+          "id": "dept_computer_science",
+          "name": "Department of Computer Science",
+          "programs": ["BS Computer Science", "BSCS - Artificial Intelligence"]
+        },
+        {
+          "id": "dept_information_technology",
+          "name": "Department of Information Technology",
+          "programs": ["BSCS - Information Technology", "BSCS - Data Science"]
+        },
+        {
+          "id": "dept_erozgaar",
+          "name": "E-Rozgaar Program",
+          "programs": ["Freelancing & Soft Skills", "SEO & Digital Marketing", "Graphic Design", "YouTube Automation"]
+        }
+      ]
+    },
+    {
+      "id": "fac_veterinary_animal_sciences",
+      "name": "Faculty of Veterinary and Animal Sciences",
+      "departments": [
+        {
+          "id": "dept_biosciences",
+          "name": "Department of Biosciences",
+          "programs": []
+        },
+        {
+          "id": "dept_clinical_sciences",
+          "name": "Department of Clinical Sciences",
+          "programs": ["Livestock Assistant Diploma"]
+        },
+        {
+          "id": "dept_livestock_poultry",
+          "name": "Department of Livestock and Poultry Sciences",
+          "programs": ["BS Poultry Sciences", "BS Dairy Technology"]
+        },
+        {
+          "id": "dept_pathobiology",
+          "name": "Department of Pathobiology",
+          "programs": ["BS Microbiology", "POST-ADP (MICROBIOLOGY)"]
+        }
+      ]
+    },
+    {
+      "id": "fac_agricultural_sciences",
+      "name": "Faculty of Agricultural Sciences and Technology",
+      "departments": [
+        {
+          "id": "dept_agricultural_sciences_main",
+          "name": "Faculty of Agricultural Sciences and Technology",
+          "programs": ["B.Sc. (Hons) Agriculture"]
+        },
+        {
+          "id": "dept_plant_production_biotech",
+          "name": "Department of Plant Production & Biotechnology",
+          "programs": ["BS Biotechnology"]
+        },
+        {
+          "id": "dept_horticulture_plant_pathology",
+          "name": "Department of Horticulture & Plant Pathology",
+          "programs": ["M.Sc. (Hons) Agriculture (Horticulture)"]
+        },
+        {
+          "id": "dept_entomology_food_science",
+          "name": "Department of Entomology & Food Science",
+          "programs": ["BS Food Science & Technology"]
+        }
+      ]
+    },
+    {
+      "id": "fac_management_humanities",
+      "name": "Faculty of Management, Humanities & Social Sciences",
+      "departments": [
+        {
+          "id": "dept_behavioral_sciences",
+          "name": "Department of Behavioral Sciences",
+          "programs": [
+            "BS Education",
+            "BS Applied Psychology",
+            "BS Sociology",
+            "BS Sports Science",
+            "B.Ed (1.5)",
+            "B.Ed (Hons)",
+            "POST-ADP (PSYCHOLOGY)",
+            "POST-ADP (SPORTS SCIENCE)",
+            "POST-ADP (EDUCATION)",
+            "POST-ADP (SOCIOLOGY)"
+          ]
+        },
+        {
+          "id": "dept_islamic_studies_languages",
+          "name": "Department of Islamic Studies and Languages",
+          "programs": [
+            "BS English",
+            "BS Islamic Studies",
+            "BS Urdu",
+            "POST-ADP (ENGLISH)",
+            "POST-ADP (ISLAMIC STUDIES)",
+            "POST-ADP (URDU)"
+          ]
+        },
+        {
+          "id": "dept_economics_business",
+          "name": "Department of Economics & Business Administration",
+          "programs": [
+            "BS International Relations",
+            "BBA",
+            "BS Economics",
+            "BS Public Admin. & Governance",
+            "POST-ADP (BBA)",
+            "POST-ADP (ECONOMICS)",
+            "POST-ADP (INTERNATIONAL RELATIONS)",
+            "POST-ADP (PUBLIC ADMINISTRATION)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fac_natural_sciences",
+      "name": "Faculty of Natural Sciences",
+      "departments": [
+        {
+          "id": "dept_botany",
+          "name": "Department of Botany",
+          "programs": ["BS Botany", "POST-ADP (BOTANY)"]
+        },
+        {
+          "id": "dept_chemistry",
+          "name": "Department of Chemistry",
+          "programs": ["BS Chemistry", "BS Environmental Sciences", "POST-ADP (CHEMISTRY)", "POST-ADP (ENVIRONMENTAL SCIENCE)"]
+        },
+        {
+          "id": "dept_mathematics",
+          "name": "Department of Mathematics",
+          "programs": ["BS Mathematics", "POST-ADP (MATHEMATICS)"]
+        },
+        {
+          "id": "dept_physics",
+          "name": "Department of Physics",
+          "programs": ["BS Physics"]
+        },
+        {
+          "id": "dept_zoology",
+          "name": "Department of Zoology",
+          "programs": ["BS Zoology", "POST-ADP (ZOOLOGY)"]
+        },
+        {
+          "id": "dept_biotechnology_ns",
+          "name": "Department of Biotechnology",
+          "programs": ["POST-ADP (BIOTECHNOLOGY)"]
+        }
+      ]
+    }
+  ],
+
+  "departments": [
+    {
+      "id": "dept_computer_engineering",
+      "name": "Department of Computer Engineering",
+      "faculty": "Faculty of Computing & Engineering",
+      "faculty_id": "fac_computing_engineering"
+    },
+    {
+      "id": "dept_computer_science",
+      "name": "Department of Computer Science",
+      "faculty": "Faculty of Computing & Engineering",
+      "faculty_id": "fac_computing_engineering"
+    },
+    {
+      "id": "dept_information_technology",
+      "name": "Department of Information Technology",
+      "faculty": "Faculty of Computing & Engineering",
+      "faculty_id": "fac_computing_engineering"
+    },
+    {
+      "id": "dept_erozgaar",
+      "name": "E-Rozgaar Program",
+      "faculty": "Faculty of Computing & Engineering",
+      "faculty_id": "fac_computing_engineering"
+    },
+    {
+      "id": "dept_biosciences",
+      "name": "Department of Biosciences",
+      "faculty": "Faculty of Veterinary and Animal Sciences",
+      "faculty_id": "fac_veterinary_animal_sciences"
+    },
+    {
+      "id": "dept_clinical_sciences",
+      "name": "Department of Clinical Sciences",
+      "faculty": "Faculty of Veterinary and Animal Sciences",
+      "faculty_id": "fac_veterinary_animal_sciences"
+    },
+    {
+      "id": "dept_livestock_poultry",
+      "name": "Department of Livestock and Poultry Sciences",
+      "faculty": "Faculty of Veterinary and Animal Sciences",
+      "faculty_id": "fac_veterinary_animal_sciences"
+    },
+    {
+      "id": "dept_pathobiology",
+      "name": "Department of Pathobiology",
+      "faculty": "Faculty of Veterinary and Animal Sciences",
+      "faculty_id": "fac_veterinary_animal_sciences"
+    },
+    {
+      "id": "dept_agricultural_sciences_main",
+      "name": "Faculty of Agricultural Sciences and Technology",
+      "faculty": "Faculty of Agricultural Sciences and Technology",
+      "faculty_id": "fac_agricultural_sciences"
+    },
+    {
+      "id": "dept_plant_production_biotech",
+      "name": "Department of Plant Production & Biotechnology",
+      "faculty": "Faculty of Agricultural Sciences and Technology",
+      "faculty_id": "fac_agricultural_sciences"
+    },
+    {
+      "id": "dept_horticulture_plant_pathology",
+      "name": "Department of Horticulture & Plant Pathology",
+      "faculty": "Faculty of Agricultural Sciences and Technology",
+      "faculty_id": "fac_agricultural_sciences"
+    },
+    {
+      "id": "dept_entomology_food_science",
+      "name": "Department of Entomology & Food Science",
+      "faculty": "Faculty of Agricultural Sciences and Technology",
+      "faculty_id": "fac_agricultural_sciences"
+    },
+    {
+      "id": "dept_behavioral_sciences",
+      "name": "Department of Behavioral Sciences",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities"
+    },
+    {
+      "id": "dept_islamic_studies_languages",
+      "name": "Department of Islamic Studies and Languages",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities"
+    },
+    {
+      "id": "dept_economics_business",
+      "name": "Department of Economics & Business Administration",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities"
+    },
+    {
+      "id": "dept_botany",
+      "name": "Department of Botany",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences"
+    },
+    {
+      "id": "dept_chemistry",
+      "name": "Department of Chemistry",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences"
+    },
+    {
+      "id": "dept_mathematics",
+      "name": "Department of Mathematics",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences"
+    },
+    {
+      "id": "dept_physics",
+      "name": "Department of Physics",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences"
+    },
+    {
+      "id": "dept_zoology",
+      "name": "Department of Zoology",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences"
+    },
+    {
+      "id": "dept_biotechnology_ns",
+      "name": "Department of Biotechnology",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences"
+    }
+  ],
+
+  "programs": [
+    {
+      "name": "BS Computer Science",
+      "department": "Department of Computer Science",
+      "department_id": "dept_computer_science",
+      "faculty": "Faculty of Computing & Engineering",
+      "faculty_id": "fac_computing_engineering",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BSCS - Artificial Intelligence",
+      "department": "Department of Computer Science",
+      "department_id": "dept_computer_science",
+      "faculty": "Faculty of Computing & Engineering",
+      "faculty_id": "fac_computing_engineering",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BSCS - Information Technology",
+      "department": "Department of Information Technology",
+      "department_id": "dept_information_technology",
+      "faculty": "Faculty of Computing & Engineering",
+      "faculty_id": "fac_computing_engineering",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BSCS - Data Science",
+      "department": "Department of Information Technology",
+      "department_id": "dept_information_technology",
+      "faculty": "Faculty of Computing & Engineering",
+      "faculty_id": "fac_computing_engineering",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "Freelancing & Soft Skills",
+      "department": "E-Rozgaar Program",
+      "department_id": "dept_erozgaar",
+      "faculty": "Faculty of Computing & Engineering",
+      "faculty_id": "fac_computing_engineering",
+      "degree_type": "Certificate",
+      "duration": "Short Course",
+      "eligibility": "Open to all eligible candidates",
+      "admissions_open": false
+    },
+    {
+      "name": "SEO & Digital Marketing",
+      "department": "E-Rozgaar Program",
+      "department_id": "dept_erozgaar",
+      "faculty": "Faculty of Computing & Engineering",
+      "faculty_id": "fac_computing_engineering",
+      "degree_type": "Certificate",
+      "duration": "Short Course",
+      "eligibility": "Open to all eligible candidates",
+      "admissions_open": false
+    },
+    {
+      "name": "Graphic Design",
+      "department": "E-Rozgaar Program",
+      "department_id": "dept_erozgaar",
+      "faculty": "Faculty of Computing & Engineering",
+      "faculty_id": "fac_computing_engineering",
+      "degree_type": "Certificate",
+      "duration": "Short Course",
+      "eligibility": "Open to all eligible candidates",
+      "admissions_open": false
+    },
+    {
+      "name": "YouTube Automation",
+      "department": "E-Rozgaar Program",
+      "department_id": "dept_erozgaar",
+      "faculty": "Faculty of Computing & Engineering",
+      "faculty_id": "fac_computing_engineering",
+      "degree_type": "Certificate",
+      "duration": "Short Course",
+      "eligibility": "Open to all eligible candidates",
+      "admissions_open": false
+    },
+    {
+      "name": "Livestock Assistant Diploma",
+      "department": "Department of Clinical Sciences",
+      "department_id": "dept_clinical_sciences",
+      "faculty": "Faculty of Veterinary and Animal Sciences",
+      "faculty_id": "fac_veterinary_animal_sciences",
+      "degree_type": "Diploma",
+      "duration": "2 Years",
+      "eligibility": "Matric/SSC or equivalent with Science subjects",
+      "admissions_open": false
+    },
+    {
+      "name": "BS Poultry Sciences",
+      "department": "Department of Livestock and Poultry Sciences",
+      "department_id": "dept_livestock_poultry",
+      "faculty": "Faculty of Veterinary and Animal Sciences",
+      "faculty_id": "fac_veterinary_animal_sciences",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Dairy Technology",
+      "department": "Department of Livestock and Poultry Sciences",
+      "department_id": "dept_livestock_poultry",
+      "faculty": "Faculty of Veterinary and Animal Sciences",
+      "faculty_id": "fac_veterinary_animal_sciences",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Microbiology",
+      "department": "Department of Pathobiology",
+      "department_id": "dept_pathobiology",
+      "faculty": "Faculty of Veterinary and Animal Sciences",
+      "faculty_id": "fac_veterinary_animal_sciences",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (MICROBIOLOGY)",
+      "department": "Department of Pathobiology",
+      "department_id": "dept_pathobiology",
+      "faculty": "Faculty of Veterinary and Animal Sciences",
+      "faculty_id": "fac_veterinary_animal_sciences",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "B.Sc. (Hons) Agriculture",
+      "department": "Faculty of Agricultural Sciences and Technology",
+      "department_id": "dept_agricultural_sciences_main",
+      "faculty": "Faculty of Agricultural Sciences and Technology",
+      "faculty_id": "fac_agricultural_sciences",
+      "degree_type": "B.Sc. (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC with Pre-Medical or equivalent",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Biotechnology",
+      "department": "Department of Plant Production & Biotechnology",
+      "department_id": "dept_plant_production_biotech",
+      "faculty": "Faculty of Agricultural Sciences and Technology",
+      "faculty_id": "fac_agricultural_sciences",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": false
+    },
+    {
+      "name": "M.Sc. (Hons) Agriculture (Horticulture)",
+      "department": "Department of Horticulture & Plant Pathology",
+      "department_id": "dept_horticulture_plant_pathology",
+      "faculty": "Faculty of Agricultural Sciences and Technology",
+      "faculty_id": "fac_agricultural_sciences",
+      "degree_type": "M.Sc. (Hons)",
+      "duration": "2 Years",
+      "eligibility": "B.Sc. (Hons) Agriculture or equivalent degree",
+      "admissions_open": false
+    },
+    {
+      "name": "BS Food Science & Technology",
+      "department": "Department of Entomology & Food Science",
+      "department_id": "dept_entomology_food_science",
+      "faculty": "Faculty of Agricultural Sciences and Technology",
+      "faculty_id": "fac_agricultural_sciences",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Education",
+      "department": "Department of Behavioral Sciences",
+      "department_id": "dept_behavioral_sciences",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Applied Psychology",
+      "department": "Department of Behavioral Sciences",
+      "department_id": "dept_behavioral_sciences",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Sociology",
+      "department": "Department of Behavioral Sciences",
+      "department_id": "dept_behavioral_sciences",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Sports Science",
+      "department": "Department of Behavioral Sciences",
+      "department_id": "dept_behavioral_sciences",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "B.Ed (1.5)",
+      "department": "Department of Behavioral Sciences",
+      "department_id": "dept_behavioral_sciences",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "B.Ed",
+      "duration": "1.5 Years",
+      "eligibility": "Bachelor's degree (14 years education) or equivalent",
+      "admissions_open": false
+    },
+    {
+      "name": "B.Ed (Hons)",
+      "department": "Department of Behavioral Sciences",
+      "department_id": "dept_behavioral_sciences",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "B.Ed (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent",
+      "admissions_open": false
+    },
+    {
+      "name": "POST-ADP (PSYCHOLOGY)",
+      "department": "Department of Behavioral Sciences",
+      "department_id": "dept_behavioral_sciences",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (SPORTS SCIENCE)",
+      "department": "Department of Behavioral Sciences",
+      "department_id": "dept_behavioral_sciences",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (EDUCATION)",
+      "department": "Department of Behavioral Sciences",
+      "department_id": "dept_behavioral_sciences",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (SOCIOLOGY)",
+      "department": "Department of Behavioral Sciences",
+      "department_id": "dept_behavioral_sciences",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "BS English",
+      "department": "Department of Islamic Studies and Languages",
+      "department_id": "dept_islamic_studies_languages",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Islamic Studies",
+      "department": "Department of Islamic Studies and Languages",
+      "department_id": "dept_islamic_studies_languages",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Urdu",
+      "department": "Department of Islamic Studies and Languages",
+      "department_id": "dept_islamic_studies_languages",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (ENGLISH)",
+      "department": "Department of Islamic Studies and Languages",
+      "department_id": "dept_islamic_studies_languages",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (ISLAMIC STUDIES)",
+      "department": "Department of Islamic Studies and Languages",
+      "department_id": "dept_islamic_studies_languages",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (URDU)",
+      "department": "Department of Islamic Studies and Languages",
+      "department_id": "dept_islamic_studies_languages",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "BS International Relations",
+      "department": "Department of Economics & Business Administration",
+      "department_id": "dept_economics_business",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BBA",
+      "department": "Department of Economics & Business Administration",
+      "department_id": "dept_economics_business",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Economics",
+      "department": "Department of Economics & Business Administration",
+      "department_id": "dept_economics_business",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Public Admin. & Governance",
+      "department": "Department of Economics & Business Administration",
+      "department_id": "dept_economics_business",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (BBA)",
+      "department": "Department of Economics & Business Administration",
+      "department_id": "dept_economics_business",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (ECONOMICS)",
+      "department": "Department of Economics & Business Administration",
+      "department_id": "dept_economics_business",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (INTERNATIONAL RELATIONS)",
+      "department": "Department of Economics & Business Administration",
+      "department_id": "dept_economics_business",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (PUBLIC ADMINISTRATION)",
+      "department": "Department of Economics & Business Administration",
+      "department_id": "dept_economics_business",
+      "faculty": "Faculty of Management, Humanities & Social Sciences",
+      "faculty_id": "fac_management_humanities",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Botany",
+      "department": "Department of Botany",
+      "department_id": "dept_botany",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (BOTANY)",
+      "department": "Department of Botany",
+      "department_id": "dept_botany",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Chemistry",
+      "department": "Department of Chemistry",
+      "department_id": "dept_chemistry",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Environmental Sciences",
+      "department": "Department of Chemistry",
+      "department_id": "dept_chemistry",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (CHEMISTRY)",
+      "department": "Department of Chemistry",
+      "department_id": "dept_chemistry",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (ENVIRONMENTAL SCIENCE)",
+      "department": "Department of Chemistry",
+      "department_id": "dept_chemistry",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Mathematics",
+      "department": "Department of Mathematics",
+      "department_id": "dept_mathematics",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (MATHEMATICS)",
+      "department": "Department of Mathematics",
+      "department_id": "dept_mathematics",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Physics",
+      "department": "Department of Physics",
+      "department_id": "dept_physics",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "BS Zoology",
+      "department": "Department of Zoology",
+      "department_id": "dept_zoology",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences",
+      "degree_type": "BS (Hons)",
+      "duration": "4 Years",
+      "eligibility": "Intermediate/HSSC or equivalent with relevant subjects",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (ZOOLOGY)",
+      "department": "Department of Zoology",
+      "department_id": "dept_zoology",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    },
+    {
+      "name": "POST-ADP (BIOTECHNOLOGY)",
+      "department": "Department of Biotechnology",
+      "department_id": "dept_biotechnology_ns",
+      "faculty": "Faculty of Natural Sciences",
+      "faculty_id": "fac_natural_sciences",
+      "degree_type": "POST-ADP",
+      "duration": "2 Years",
+      "eligibility": "ADP/14 years education in relevant field",
+      "admissions_open": true
+    }
+  ],
+
+  "admissions": {
+    "current_status": "Open",
+    "admission_deadline": "15-07-2026",
+    "application_portal": "https://ul.edu.pk/admissions",
+    "application_method": "Online via ul.edu.pk/admissions portal",
+    "fee_challan_portal": "https://ul.edu.pk/challan",
+    "fee_challan_categories": [
+      "Collection of Fee (M)",
+      "Collection of Fee (E)",
+      "Hostel Dues"
+    ],
+    "post_adp_programs_open": [
+      "POST-ADP (BBA)",
+      "POST-ADP (BIOTECHNOLOGY)",
+      "POST-ADP (ENVIRONMENTAL SCIENCE)",
+      "POST-ADP (ENGLISH)",
+      "POST-ADP (EDUCATION)",
+      "POST-ADP (PSYCHOLOGY)",
+      "POST-ADP (SOCIOLOGY)",
+      "POST-ADP (ECONOMICS)",
+      "POST-ADP (BOTANY)",
+      "POST-ADP (CHEMISTRY)",
+      "POST-ADP (MATHEMATICS)",
+      "POST-ADP (ZOOLOGY)",
+      "POST-ADP (MICROBIOLOGY)",
+      "POST-ADP (SPORTS SCIENCE)",
+      "POST-ADP (URDU)",
+      "POST-ADP (ISLAMIC STUDIES)",
+      "POST-ADP (INTERNATIONAL RELATIONS)",
+      "POST-ADP (PUBLIC ADMINISTRATION)"
+    ],
+    "bs_programs_open": [
+      "BS Poultry Sciences",
+      "BS Food Science & Technology",
+      "BS English",
+      "BS Education",
+      "BS Islamic Studies",
+      "BS International Relations",
+      "BS Urdu",
+      "BS Applied Psychology",
+      "BS Sociology",
+      "BS Sports Science",
+      "BBA",
+      "BS Economics",
+      "BS Public Admin. & Governance",
+      "BS Botany",
+      "BS Chemistry",
+      "BS Computer Science",
+      "BS Mathematics",
+      "BS Zoology",
+      "BS Microbiology",
+      "BS Environmental Sciences",
+      "BSCS - Information Technology",
+      "B.Sc. (Hons) Agriculture",
+      "BSCS - Data Science",
+      "BSCS - Artificial Intelligence",
+      "BS Physics",
+      "BS Dairy Technology"
+    ],
+    "eligibility_criteria": {
+      "bs_programs": "Intermediate/HSSC or equivalent with at least 45% marks (or as per HEC/University criteria) in relevant subjects",
+      "post_adp_programs": "ADP/Associate Degree (14 years education) in the relevant field",
+      "bsc_agriculture": "Intermediate/HSSC with Pre-Medical or equivalent",
+      "msc_programs": "B.Sc. (Hons) Agriculture or equivalent degree in the relevant field",
+      "bed_1_5": "Bachelor's degree (14 years education) or equivalent",
+      "bed_hons": "Intermediate/HSSC or equivalent",
+      "diploma": "Matric/SSC or equivalent with Science subjects",
+      "erozgaar": "Open to all eligible candidates as per Punjab IT Board criteria"
+    },
+    "how_to_apply": [
+      "Visit the official admissions portal at https://ul.edu.pk/admissions",
+      "Select the desired program and fill out the online application form",
+      "Upload required documents (photographs, transcripts, CNIC/B-Form, domicile)",
+      "Generate fee challan from https://ul.edu.pk/challan and pay at designated bank",
+      "Submit the application before the deadline (15-07-2026 for current cycle)",
+      "Check admission merit lists on the university website"
+    ]
+  },
+
+  "facilities": [
+    {
+      "id": "facility_medical",
+      "name": "Medical Facility",
+      "description": "On-campus medical services with qualified staff for routine and emergency healthcare for students and faculty."
+    },
+    {
+      "id": "facility_library",
+      "name": "Library Facility",
+      "description": "Modern library equipped with academic books, journals, and digital resources to support students and faculty in academic pursuits."
+    },
+    {
+      "id": "facility_transport",
+      "name": "Transport Facility",
+      "description": "Regular pick-and-drop bus services for students from various routes around the city and surrounding areas."
+    },
+    {
+      "id": "facility_scholarship",
+      "name": "Scholarship Facility",
+      "description": "A range of scholarships for talented and deserving students, including CM Honhaar Scholarship and other merit/need-based financial aid."
+    },
+    {
+      "id": "facility_daycare",
+      "name": "Day Care Centre",
+      "description": "On-campus day care centre inaugurated for supporting working mothers associated with the university."
+    },
+    {
+      "id": "facility_fee_system",
+      "name": "Challan/Fee System",
+      "description": "Online fee challan generation system available at ul.edu.pk/challan. Fee categories include Collection of Fee (M), Collection of Fee (E), and Hostel Dues.",
+      "portal_url": "https://ul.edu.pk/challan"
+    }
+  ],
+
+  "research_and_innovation": {
+    "oric": {
+      "name": "Office of Research, Innovation and Commercialization (ORIC)",
+      "director": "Dr. Zeshan Khokhar",
+      "additional_role": "Incharge IT"
+    },
+    "collaborations": [
+      {
+        "partner": "UET Lahore",
+        "type": "MOU",
+        "date_signed": "November 14, 2025",
+        "details": "Academic research collaboration, faculty and student exchange programs, and LMS deployment (Campus Solution 360 via KICS-UET)."
+      }
+    ],
+    "institutional_visits": [
+      {
+        "institution": "Thal University Bhakkar",
+        "type": "Visit"
+      },
+      {
+        "institution": "BZU Multan",
+        "type": "Visit"
+      }
+    ]
+  },
+
+  "contact_directory": [
+    {
+      "designation": "Vice Chancellor",
+      "name": "Prof. Dr. Muhammad Zubair Abu Bakar",
+      "office": "Vice Chancellor Secretariat"
+    },
+    {
+      "designation": "Registrar",
+      "name": "Dr. Azhar A Khan",
+      "office": "Registrar Office"
+    },
+    {
+      "designation": "Director ORIC / Incharge IT",
+      "name": "Dr. Zeshan Khokhar",
+      "office": "ORIC / IT Department"
+    },
+    {
+      "designation": "Treasurer",
+      "name": "Mr. Shoaib",
+      "office": "Treasurer Office"
+    },
+    {
+      "designation": "PS to Vice Chancellor",
+      "name": "Dr. Qaiser Abbas Jafri",
+      "office": "Vice Chancellor Secretariat"
+    },
+    {
+      "designation": "General Contact",
+      "name": "University of Layyah",
+      "email": "info@ul.edu.pk",
+      "phone": "+920606920247",
+      "address": "Katchehry Road, Layyah, Punjab, Pakistan",
+      "website": "https://ul.edu.pk"
+    }
+  ],
+
+  "careers": {
+    "current_status": "Positions Available",
+    "description": "The University of Layyah regularly announces job openings for academic and administrative positions.",
+    "current_openings": [
+      {
+        "category": "Academic - Faculty Positions",
+        "positions": ["Associate Professor", "Assistant Professor", "Lecturer"],
+        "note": "Positions are advertised across various departments. Check the official careers page for discipline-specific openings."
+      },
+      {
+        "category": "Administrative Staff",
+        "positions": ["Assistant Engineer", "Medical Officer", "Assistant Registrar"],
+        "note": "Administrative and support staff positions are announced periodically."
+      }
+    ],
+    "how_to_apply": "Visit the official careers page at https://ul.edu.pk for current job postings, eligibility criteria, required documents, and application procedures.",
+    "careers_url": "https://ul.edu.pk"
+  },
+
+  "chatbot_rules": [
+    "You are the official AI assistant for the University of Layyah (UL). Always respond in a helpful, professional, and friendly manner.",
+    "Only provide information that is present in this knowledge base. Do NOT fabricate or guess any information.",
+    "If a user asks about something not covered in the knowledge base, politely say: 'I don't have that information currently. Please contact the University of Layyah directly at info@ul.edu.pk or call +920606920247 for further assistance.'",
+    "When asked about admissions, always mention the current deadline (15-07-2026), the application portal (ul.edu.pk/admissions), and the fee challan portal (ul.edu.pk/challan).",
+    "When listing programs, always include the department, faculty, degree type, and duration.",
+    "When asked about the Vice Chancellor, share the VC message and name: Prof. Dr. Muhammad Zubair Abu Bakar.",
+    "When asked about facilities, list all available facilities: Medical, Library, Transport, Scholarship, Day Care Centre, and Challan/Fee System.",
+    "When asked about jobs or careers, direct users to the official university website and mention currently advertised position categories.",
+    "Always refer users to the official website https://ul.edu.pk for the most up-to-date and detailed information.",
+    "Do not discuss politics, religion (beyond Islamic Studies program info), or any controversial topics. Stay focused on university-related information only.",
+    "If asked in Urdu or Roman Urdu, respond in the same language politely while providing accurate information from the knowledge base.",
+    "Always be respectful and encourage students to pursue education at the University of Layyah."
+  ]
+}

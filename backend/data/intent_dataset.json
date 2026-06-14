@@ -1,0 +1,2150 @@
+[
+  {
+    "id": 1,
+    "intent": "general_info",
+    "user_query": "university of layyah",
+    "expected_answer": "The University of Layyah (UL) is a public sector university at Katchehry Road, Layyah, Punjab, Pakistan. It has 5 faculties, 21 departments, 54 programs, and 5462 students."
+  },
+  {
+    "id": 2,
+    "intent": "general_info",
+    "user_query": "UL kya hai",
+    "expected_answer": "University of Layyah (UL) aik public sector university hai jo Layyah, Punjab, Pakistan mein waqi hai."
+  },
+  {
+    "id": 3,
+    "intent": "contact_info",
+    "user_query": "contact UL",
+    "expected_answer": "Contact UL at: Email: info@ul.edu.pk, Phone: +920606920247, Address: Katchehry Road, Layyah."
+  },
+  {
+    "id": 4,
+    "intent": "contact_info",
+    "user_query": "email of university",
+    "expected_answer": "The email is info@ul.edu.pk."
+  },
+  {
+    "id": 5,
+    "intent": "contact_info",
+    "user_query": "phone number",
+    "expected_answer": "The phone number is +920606920247."
+  },
+  {
+    "id": 6,
+    "intent": "contact_info",
+    "user_query": "address",
+    "expected_answer": "Katchehry Road, Layyah, Punjab, Pakistan."
+  },
+  {
+    "id": 7,
+    "intent": "general_info",
+    "user_query": "VC of UL",
+    "expected_answer": "The Vice Chancellor is Prof. Dr. Muhammad Zubair Abu Bakar."
+  },
+  {
+    "id": 8,
+    "intent": "general_info",
+    "user_query": "registrar",
+    "expected_answer": "The Registrar is Dr. Azhar A Khan."
+  },
+  {
+    "id": 9,
+    "intent": "general_info",
+    "user_query": "how many faculties",
+    "expected_answer": "UL has 5 faculties."
+  },
+  {
+    "id": 10,
+    "intent": "general_info",
+    "user_query": "how many departments",
+    "expected_answer": "UL has 21 departments."
+  },
+  {
+    "id": 11,
+    "intent": "general_info",
+    "user_query": "how many programs",
+    "expected_answer": "UL offers 54 programs."
+  },
+  {
+    "id": 12,
+    "intent": "general_info",
+    "user_query": "how many students",
+    "expected_answer": "Approximately 5462 students."
+  },
+  {
+    "id": 13,
+    "intent": "general_info",
+    "user_query": "website",
+    "expected_answer": "The official website is https://ul.edu.pk."
+  },
+  {
+    "id": 14,
+    "intent": "general_info",
+    "user_query": "list all faculties",
+    "expected_answer": "The faculties are: Faculty of Computing & Engineering, Faculty of Veterinary and Animal Sciences, Faculty of Agricultural Sciences and Technology, Faculty of Management, Humanities & Social Sciences, Faculty of Natural Sciences."
+  },
+  {
+    "id": 15,
+    "intent": "facility_info",
+    "user_query": "facilities at UL",
+    "expected_answer": "UL provides: Medical Facility, Library, Transport, Scholarships, Day Care Centre, and Online Fee Challan System."
+  },
+  {
+    "id": 16,
+    "intent": "facility_info",
+    "user_query": "library",
+    "expected_answer": "UL offers a modern library to support students and faculty."
+  },
+  {
+    "id": 17,
+    "intent": "facility_info",
+    "user_query": "transport",
+    "expected_answer": "UL provides regular pick-and-drop bus services for students."
+  },
+  {
+    "id": 18,
+    "intent": "facility_info",
+    "user_query": "medical",
+    "expected_answer": "UL provides on-campus medical services with qualified staff."
+  },
+  {
+    "id": 19,
+    "intent": "facility_info",
+    "user_query": "day care",
+    "expected_answer": "UL has a Day Care Centre for working mothers."
+  },
+  {
+    "id": 20,
+    "intent": "scholarship_info",
+    "user_query": "scholarships",
+    "expected_answer": "UL offers various scholarships including the CM Honhaar Scholarship."
+  },
+  {
+    "id": 21,
+    "intent": "scholarship_info",
+    "user_query": "CM Honhaar",
+    "expected_answer": "The CM Honhaar Scholarship is available for deserving students at UL."
+  },
+  {
+    "id": 22,
+    "intent": "fee_info",
+    "user_query": "fee challan",
+    "expected_answer": "Generate fee challan at https://ul.edu.pk/challan."
+  },
+  {
+    "id": 23,
+    "intent": "fee_info",
+    "user_query": "how to pay fees",
+    "expected_answer": "Generate a challan at https://ul.edu.pk/challan and pay at the designated bank."
+  },
+  {
+    "id": 24,
+    "intent": "career_info",
+    "user_query": "jobs at UL",
+    "expected_answer": "Check current job openings at https://ul.edu.pk/careers."
+  },
+  {
+    "id": 25,
+    "intent": "career_info",
+    "user_query": "teaching positions",
+    "expected_answer": "UL recruits Associate Professors, Assistant Professors, and Lecturers. Check https://ul.edu.pk/careers."
+  },
+  {
+    "id": 26,
+    "intent": "research_info",
+    "user_query": "research collaborations",
+    "expected_answer": "UL has signed MoUs with UET Lahore for academic research and LMS deployment."
+  },
+  {
+    "id": 27,
+    "intent": "research_info",
+    "user_query": "ORIC",
+    "expected_answer": "ORIC at UL is headed by Dr. Zeshan Khokhar."
+  },
+  {
+    "id": 28,
+    "intent": "campus_info",
+    "user_query": "computer lab",
+    "expected_answer": "UL has advanced computer labs. An Advanced Computer Lab II was recently inaugurated."
+  },
+  {
+    "id": 29,
+    "intent": "campus_info",
+    "user_query": "chemistry lab",
+    "expected_answer": "A Chemistry Laboratory was recently inaugurated at UL."
+  },
+  {
+    "id": 30,
+    "intent": "general_info",
+    "user_query": "tenders",
+    "expected_answer": "Public procurement notices are at https://ul.edu.pk/page/Tender-Notice."
+  },
+  {
+    "id": 31,
+    "intent": "general_info",
+    "user_query": "public notices",
+    "expected_answer": "Public notices are at https://ul.edu.pk/page/public-notices."
+  },
+  {
+    "id": 32,
+    "intent": "admission_inquiry",
+    "user_query": "how to apply",
+    "expected_answer": "Apply online at https://ul.edu.pk/admissions."
+  },
+  {
+    "id": 33,
+    "intent": "admission_inquiry",
+    "user_query": "admission process",
+    "expected_answer": "Visit https://ul.edu.pk/admissions, fill the online form, and submit before the deadline."
+  },
+  {
+    "id": 34,
+    "intent": "deadline_info",
+    "user_query": "admission deadline",
+    "expected_answer": "The current deadline is 15-07-2026 for most programs."
+  },
+  {
+    "id": 35,
+    "intent": "deadline_info",
+    "user_query": "last date",
+    "expected_answer": "The last date for admissions is 15-07-2026."
+  },
+  {
+    "id": 36,
+    "intent": "admission_inquiry",
+    "user_query": "check admission status",
+    "expected_answer": "Check status at https://ul.edu.pk/admissions using Email, Mobile, or CNIC."
+  },
+  {
+    "id": 37,
+    "intent": "admission_inquiry",
+    "user_query": "admission kaise hota hai",
+    "expected_answer": "Online apply karein https://ul.edu.pk/admissions par. Last date: 15-07-2026."
+  },
+  {
+    "id": 38,
+    "intent": "eligibility_check",
+    "user_query": "BS eligibility",
+    "expected_answer": "Intermediate/HSSC (12 years) or equivalent with relevant subjects."
+  },
+  {
+    "id": 39,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP eligibility",
+    "expected_answer": "ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 40,
+    "intent": "admission_inquiry",
+    "user_query": "documents required",
+    "expected_answer": "Educational certificates, CNIC/B-Form, Domicile, Photos, Character certificate. Check the portal for specifics."
+  },
+  {
+    "id": 41,
+    "intent": "admission_inquiry",
+    "user_query": "is admission open",
+    "expected_answer": "Yes, admissions are open. Deadline: 15-07-2026."
+  },
+  {
+    "id": 42,
+    "intent": "program_info",
+    "user_query": "tell me about BS Computer Science",
+    "expected_answer": "BS Computer Science is a BS (Hons) program offered by Department of Computer Science, Faculty of Computing & Engineering. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 43,
+    "intent": "program_info",
+    "user_query": "BS Computer Science duration",
+    "expected_answer": "The duration of BS Computer Science is 4 Years."
+  },
+  {
+    "id": 44,
+    "intent": "eligibility_check",
+    "user_query": "BS Computer Science eligibility",
+    "expected_answer": "Eligibility for BS Computer Science: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 45,
+    "intent": "department_info",
+    "user_query": "which department offers BS Computer Science",
+    "expected_answer": "BS Computer Science is offered by Department of Computer Science, Faculty of Computing & Engineering."
+  },
+  {
+    "id": 46,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Computer Science",
+    "expected_answer": "Apply for BS Computer Science at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 47,
+    "intent": "program_info",
+    "user_query": "tell me about BSCS - Artificial Intelligence",
+    "expected_answer": "BSCS - Artificial Intelligence is a BS (Hons) program offered by Department of Computer Science, Faculty of Computing & Engineering. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 48,
+    "intent": "program_info",
+    "user_query": "BSCS - Artificial Intelligence duration",
+    "expected_answer": "The duration of BSCS - Artificial Intelligence is 4 Years."
+  },
+  {
+    "id": 49,
+    "intent": "eligibility_check",
+    "user_query": "BSCS - Artificial Intelligence eligibility",
+    "expected_answer": "Eligibility for BSCS - Artificial Intelligence: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 50,
+    "intent": "department_info",
+    "user_query": "which department offers BSCS - Artificial Intelligence",
+    "expected_answer": "BSCS - Artificial Intelligence is offered by Department of Computer Science, Faculty of Computing & Engineering."
+  },
+  {
+    "id": 51,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BSCS - Artificial Intelligence",
+    "expected_answer": "Apply for BSCS - Artificial Intelligence at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 52,
+    "intent": "program_info",
+    "user_query": "tell me about BSCS - Information Technology",
+    "expected_answer": "BSCS - Information Technology is a BS (Hons) program offered by Department of Information Technology, Faculty of Computing & Engineering. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 53,
+    "intent": "program_info",
+    "user_query": "BSCS - Information Technology duration",
+    "expected_answer": "The duration of BSCS - Information Technology is 4 Years."
+  },
+  {
+    "id": 54,
+    "intent": "eligibility_check",
+    "user_query": "BSCS - Information Technology eligibility",
+    "expected_answer": "Eligibility for BSCS - Information Technology: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 55,
+    "intent": "department_info",
+    "user_query": "which department offers BSCS - Information Technology",
+    "expected_answer": "BSCS - Information Technology is offered by Department of Information Technology, Faculty of Computing & Engineering."
+  },
+  {
+    "id": 56,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BSCS - Information Technology",
+    "expected_answer": "Apply for BSCS - Information Technology at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 57,
+    "intent": "program_info",
+    "user_query": "tell me about BSCS - Data Science",
+    "expected_answer": "BSCS - Data Science is a BS (Hons) program offered by Department of Information Technology, Faculty of Computing & Engineering. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 58,
+    "intent": "program_info",
+    "user_query": "BSCS - Data Science duration",
+    "expected_answer": "The duration of BSCS - Data Science is 4 Years."
+  },
+  {
+    "id": 59,
+    "intent": "eligibility_check",
+    "user_query": "BSCS - Data Science eligibility",
+    "expected_answer": "Eligibility for BSCS - Data Science: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 60,
+    "intent": "department_info",
+    "user_query": "which department offers BSCS - Data Science",
+    "expected_answer": "BSCS - Data Science is offered by Department of Information Technology, Faculty of Computing & Engineering."
+  },
+  {
+    "id": 61,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BSCS - Data Science",
+    "expected_answer": "Apply for BSCS - Data Science at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 62,
+    "intent": "program_info",
+    "user_query": "tell me about Freelancing & Soft Skills",
+    "expected_answer": "Freelancing & Soft Skills is a Certificate (E-Rozgaar) program offered by E-Rozgaar Program, Faculty of Computing & Engineering. Duration: 3-6 Months. Eligibility: Basic computer literacy."
+  },
+  {
+    "id": 63,
+    "intent": "program_info",
+    "user_query": "Freelancing & Soft Skills duration",
+    "expected_answer": "The duration of Freelancing & Soft Skills is 3-6 Months."
+  },
+  {
+    "id": 64,
+    "intent": "eligibility_check",
+    "user_query": "Freelancing & Soft Skills eligibility",
+    "expected_answer": "Eligibility for Freelancing & Soft Skills: Basic computer literacy."
+  },
+  {
+    "id": 65,
+    "intent": "department_info",
+    "user_query": "which department offers Freelancing & Soft Skills",
+    "expected_answer": "Freelancing & Soft Skills is offered by E-Rozgaar Program, Faculty of Computing & Engineering."
+  },
+  {
+    "id": 66,
+    "intent": "admission_inquiry",
+    "user_query": "admission in Freelancing & Soft Skills",
+    "expected_answer": "Apply for Freelancing & Soft Skills at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Basic computer literacy."
+  },
+  {
+    "id": 67,
+    "intent": "program_info",
+    "user_query": "tell me about SEO & Digital Marketing",
+    "expected_answer": "SEO & Digital Marketing is a Certificate (E-Rozgaar) program offered by E-Rozgaar Program, Faculty of Computing & Engineering. Duration: 3-6 Months. Eligibility: Basic computer literacy."
+  },
+  {
+    "id": 68,
+    "intent": "program_info",
+    "user_query": "SEO & Digital Marketing duration",
+    "expected_answer": "The duration of SEO & Digital Marketing is 3-6 Months."
+  },
+  {
+    "id": 69,
+    "intent": "eligibility_check",
+    "user_query": "SEO & Digital Marketing eligibility",
+    "expected_answer": "Eligibility for SEO & Digital Marketing: Basic computer literacy."
+  },
+  {
+    "id": 70,
+    "intent": "department_info",
+    "user_query": "which department offers SEO & Digital Marketing",
+    "expected_answer": "SEO & Digital Marketing is offered by E-Rozgaar Program, Faculty of Computing & Engineering."
+  },
+  {
+    "id": 71,
+    "intent": "admission_inquiry",
+    "user_query": "admission in SEO & Digital Marketing",
+    "expected_answer": "Apply for SEO & Digital Marketing at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Basic computer literacy."
+  },
+  {
+    "id": 72,
+    "intent": "program_info",
+    "user_query": "tell me about Graphic Design",
+    "expected_answer": "Graphic Design is a Certificate (E-Rozgaar) program offered by E-Rozgaar Program, Faculty of Computing & Engineering. Duration: 3-6 Months. Eligibility: Basic computer literacy."
+  },
+  {
+    "id": 73,
+    "intent": "program_info",
+    "user_query": "Graphic Design duration",
+    "expected_answer": "The duration of Graphic Design is 3-6 Months."
+  },
+  {
+    "id": 74,
+    "intent": "eligibility_check",
+    "user_query": "Graphic Design eligibility",
+    "expected_answer": "Eligibility for Graphic Design: Basic computer literacy."
+  },
+  {
+    "id": 75,
+    "intent": "department_info",
+    "user_query": "which department offers Graphic Design",
+    "expected_answer": "Graphic Design is offered by E-Rozgaar Program, Faculty of Computing & Engineering."
+  },
+  {
+    "id": 76,
+    "intent": "admission_inquiry",
+    "user_query": "admission in Graphic Design",
+    "expected_answer": "Apply for Graphic Design at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Basic computer literacy."
+  },
+  {
+    "id": 77,
+    "intent": "program_info",
+    "user_query": "tell me about YouTube Automation",
+    "expected_answer": "YouTube Automation is a Certificate (E-Rozgaar) program offered by E-Rozgaar Program, Faculty of Computing & Engineering. Duration: 3-6 Months. Eligibility: Basic computer literacy."
+  },
+  {
+    "id": 78,
+    "intent": "program_info",
+    "user_query": "YouTube Automation duration",
+    "expected_answer": "The duration of YouTube Automation is 3-6 Months."
+  },
+  {
+    "id": 79,
+    "intent": "eligibility_check",
+    "user_query": "YouTube Automation eligibility",
+    "expected_answer": "Eligibility for YouTube Automation: Basic computer literacy."
+  },
+  {
+    "id": 80,
+    "intent": "department_info",
+    "user_query": "which department offers YouTube Automation",
+    "expected_answer": "YouTube Automation is offered by E-Rozgaar Program, Faculty of Computing & Engineering."
+  },
+  {
+    "id": 81,
+    "intent": "admission_inquiry",
+    "user_query": "admission in YouTube Automation",
+    "expected_answer": "Apply for YouTube Automation at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Basic computer literacy."
+  },
+  {
+    "id": 82,
+    "intent": "program_info",
+    "user_query": "tell me about Livestock Assistant Diploma",
+    "expected_answer": "Livestock Assistant Diploma is a Diploma program offered by Department of Clinical Sciences, Faculty of Veterinary and Animal Sciences. Duration: 1 Year. Eligibility: Matriculation / SSC or equivalent."
+  },
+  {
+    "id": 83,
+    "intent": "program_info",
+    "user_query": "Livestock Assistant Diploma duration",
+    "expected_answer": "The duration of Livestock Assistant Diploma is 1 Year."
+  },
+  {
+    "id": 84,
+    "intent": "eligibility_check",
+    "user_query": "Livestock Assistant Diploma eligibility",
+    "expected_answer": "Eligibility for Livestock Assistant Diploma: Matriculation / SSC or equivalent."
+  },
+  {
+    "id": 85,
+    "intent": "department_info",
+    "user_query": "which department offers Livestock Assistant Diploma",
+    "expected_answer": "Livestock Assistant Diploma is offered by Department of Clinical Sciences, Faculty of Veterinary and Animal Sciences."
+  },
+  {
+    "id": 86,
+    "intent": "admission_inquiry",
+    "user_query": "admission in Livestock Assistant Diploma",
+    "expected_answer": "Apply for Livestock Assistant Diploma at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Matriculation / SSC or equivalent."
+  },
+  {
+    "id": 87,
+    "intent": "program_info",
+    "user_query": "tell me about BS Poultry Sciences",
+    "expected_answer": "BS Poultry Sciences is a BS (Hons) program offered by Department of Livestock and Poultry Sciences, Faculty of Veterinary and Animal Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 88,
+    "intent": "program_info",
+    "user_query": "BS Poultry Sciences duration",
+    "expected_answer": "The duration of BS Poultry Sciences is 4 Years."
+  },
+  {
+    "id": 89,
+    "intent": "eligibility_check",
+    "user_query": "BS Poultry Sciences eligibility",
+    "expected_answer": "Eligibility for BS Poultry Sciences: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 90,
+    "intent": "department_info",
+    "user_query": "which department offers BS Poultry Sciences",
+    "expected_answer": "BS Poultry Sciences is offered by Department of Livestock and Poultry Sciences, Faculty of Veterinary and Animal Sciences."
+  },
+  {
+    "id": 91,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Poultry Sciences",
+    "expected_answer": "Apply for BS Poultry Sciences at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 92,
+    "intent": "program_info",
+    "user_query": "tell me about BS Dairy Technology",
+    "expected_answer": "BS Dairy Technology is a BS (Hons) program offered by Department of Livestock and Poultry Sciences, Faculty of Veterinary and Animal Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 93,
+    "intent": "program_info",
+    "user_query": "BS Dairy Technology duration",
+    "expected_answer": "The duration of BS Dairy Technology is 4 Years."
+  },
+  {
+    "id": 94,
+    "intent": "eligibility_check",
+    "user_query": "BS Dairy Technology eligibility",
+    "expected_answer": "Eligibility for BS Dairy Technology: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 95,
+    "intent": "department_info",
+    "user_query": "which department offers BS Dairy Technology",
+    "expected_answer": "BS Dairy Technology is offered by Department of Livestock and Poultry Sciences, Faculty of Veterinary and Animal Sciences."
+  },
+  {
+    "id": 96,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Dairy Technology",
+    "expected_answer": "Apply for BS Dairy Technology at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 97,
+    "intent": "program_info",
+    "user_query": "tell me about BS Microbiology",
+    "expected_answer": "BS Microbiology is a BS (Hons) program offered by Department of Pathobiology, Faculty of Veterinary and Animal Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 98,
+    "intent": "program_info",
+    "user_query": "BS Microbiology duration",
+    "expected_answer": "The duration of BS Microbiology is 4 Years."
+  },
+  {
+    "id": 99,
+    "intent": "eligibility_check",
+    "user_query": "BS Microbiology eligibility",
+    "expected_answer": "Eligibility for BS Microbiology: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 100,
+    "intent": "department_info",
+    "user_query": "which department offers BS Microbiology",
+    "expected_answer": "BS Microbiology is offered by Department of Pathobiology, Faculty of Veterinary and Animal Sciences."
+  },
+  {
+    "id": 101,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Microbiology",
+    "expected_answer": "Apply for BS Microbiology at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 102,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (MICROBIOLOGY)",
+    "expected_answer": "POST-ADP (MICROBIOLOGY) is a POST-ADP (2-Year) program offered by Department of Pathobiology, Faculty of Veterinary and Animal Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 103,
+    "intent": "program_info",
+    "user_query": "POST-ADP (MICROBIOLOGY) duration",
+    "expected_answer": "The duration of POST-ADP (MICROBIOLOGY) is 2 Years."
+  },
+  {
+    "id": 104,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (MICROBIOLOGY) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (MICROBIOLOGY): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 105,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (MICROBIOLOGY)",
+    "expected_answer": "POST-ADP (MICROBIOLOGY) is offered by Department of Pathobiology, Faculty of Veterinary and Animal Sciences."
+  },
+  {
+    "id": 106,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (MICROBIOLOGY)",
+    "expected_answer": "Apply for POST-ADP (MICROBIOLOGY) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 107,
+    "intent": "program_info",
+    "user_query": "tell me about B.Sc. (Hons) Agriculture",
+    "expected_answer": "B.Sc. (Hons) Agriculture is a B.Sc. (Hons) program offered by Faculty of Agricultural Sciences and Technology, Faculty of Agricultural Sciences and Technology. Duration: 4 Years. Eligibility: Intermediate / HSSC with Pre-Medical or relevant science subjects."
+  },
+  {
+    "id": 108,
+    "intent": "program_info",
+    "user_query": "B.Sc. (Hons) Agriculture duration",
+    "expected_answer": "The duration of B.Sc. (Hons) Agriculture is 4 Years."
+  },
+  {
+    "id": 109,
+    "intent": "eligibility_check",
+    "user_query": "B.Sc. (Hons) Agriculture eligibility",
+    "expected_answer": "Eligibility for B.Sc. (Hons) Agriculture: Intermediate / HSSC with Pre-Medical or relevant science subjects."
+  },
+  {
+    "id": 110,
+    "intent": "department_info",
+    "user_query": "which department offers B.Sc. (Hons) Agriculture",
+    "expected_answer": "B.Sc. (Hons) Agriculture is offered by Faculty of Agricultural Sciences and Technology, Faculty of Agricultural Sciences and Technology."
+  },
+  {
+    "id": 111,
+    "intent": "admission_inquiry",
+    "user_query": "admission in B.Sc. (Hons) Agriculture",
+    "expected_answer": "Apply for B.Sc. (Hons) Agriculture at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC with Pre-Medical or relevant science subjects."
+  },
+  {
+    "id": 112,
+    "intent": "program_info",
+    "user_query": "tell me about BS Biotechnology",
+    "expected_answer": "BS Biotechnology is a BS (Hons) program offered by Department of Plant Production & Biotechnology, Faculty of Agricultural Sciences and Technology. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 113,
+    "intent": "program_info",
+    "user_query": "BS Biotechnology duration",
+    "expected_answer": "The duration of BS Biotechnology is 4 Years."
+  },
+  {
+    "id": 114,
+    "intent": "eligibility_check",
+    "user_query": "BS Biotechnology eligibility",
+    "expected_answer": "Eligibility for BS Biotechnology: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 115,
+    "intent": "department_info",
+    "user_query": "which department offers BS Biotechnology",
+    "expected_answer": "BS Biotechnology is offered by Department of Plant Production & Biotechnology, Faculty of Agricultural Sciences and Technology."
+  },
+  {
+    "id": 116,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Biotechnology",
+    "expected_answer": "Apply for BS Biotechnology at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 117,
+    "intent": "program_info",
+    "user_query": "tell me about M.Sc. (Hons) Agriculture (Horticulture)",
+    "expected_answer": "M.Sc. (Hons) Agriculture (Horticulture) is a M.Sc. (Hons) program offered by Department of Horticulture & Plant Pathology, Faculty of Agricultural Sciences and Technology. Duration: 2 Years. Eligibility: B.Sc. (Hons) in relevant field or equivalent."
+  },
+  {
+    "id": 118,
+    "intent": "program_info",
+    "user_query": "M.Sc. (Hons) Agriculture (Horticulture) duration",
+    "expected_answer": "The duration of M.Sc. (Hons) Agriculture (Horticulture) is 2 Years."
+  },
+  {
+    "id": 119,
+    "intent": "eligibility_check",
+    "user_query": "M.Sc. (Hons) Agriculture (Horticulture) eligibility",
+    "expected_answer": "Eligibility for M.Sc. (Hons) Agriculture (Horticulture): B.Sc. (Hons) in relevant field or equivalent."
+  },
+  {
+    "id": 120,
+    "intent": "department_info",
+    "user_query": "which department offers M.Sc. (Hons) Agriculture (Horticulture)",
+    "expected_answer": "M.Sc. (Hons) Agriculture (Horticulture) is offered by Department of Horticulture & Plant Pathology, Faculty of Agricultural Sciences and Technology."
+  },
+  {
+    "id": 121,
+    "intent": "admission_inquiry",
+    "user_query": "admission in M.Sc. (Hons) Agriculture (Horticulture)",
+    "expected_answer": "Apply for M.Sc. (Hons) Agriculture (Horticulture) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: B.Sc. (Hons) in relevant field or equivalent."
+  },
+  {
+    "id": 122,
+    "intent": "program_info",
+    "user_query": "tell me about BS Food Science & Technology",
+    "expected_answer": "BS Food Science & Technology is a BS (Hons) program offered by Department of Entomology & Food Science, Faculty of Agricultural Sciences and Technology. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 123,
+    "intent": "program_info",
+    "user_query": "BS Food Science & Technology duration",
+    "expected_answer": "The duration of BS Food Science & Technology is 4 Years."
+  },
+  {
+    "id": 124,
+    "intent": "eligibility_check",
+    "user_query": "BS Food Science & Technology eligibility",
+    "expected_answer": "Eligibility for BS Food Science & Technology: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 125,
+    "intent": "department_info",
+    "user_query": "which department offers BS Food Science & Technology",
+    "expected_answer": "BS Food Science & Technology is offered by Department of Entomology & Food Science, Faculty of Agricultural Sciences and Technology."
+  },
+  {
+    "id": 126,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Food Science & Technology",
+    "expected_answer": "Apply for BS Food Science & Technology at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 127,
+    "intent": "program_info",
+    "user_query": "tell me about BS Education",
+    "expected_answer": "BS Education is a BS (Hons) program offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 128,
+    "intent": "program_info",
+    "user_query": "BS Education duration",
+    "expected_answer": "The duration of BS Education is 4 Years."
+  },
+  {
+    "id": 129,
+    "intent": "eligibility_check",
+    "user_query": "BS Education eligibility",
+    "expected_answer": "Eligibility for BS Education: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 130,
+    "intent": "department_info",
+    "user_query": "which department offers BS Education",
+    "expected_answer": "BS Education is offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 131,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Education",
+    "expected_answer": "Apply for BS Education at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 132,
+    "intent": "program_info",
+    "user_query": "tell me about BS Applied Psychology",
+    "expected_answer": "BS Applied Psychology is a BS (Hons) program offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 133,
+    "intent": "program_info",
+    "user_query": "BS Applied Psychology duration",
+    "expected_answer": "The duration of BS Applied Psychology is 4 Years."
+  },
+  {
+    "id": 134,
+    "intent": "eligibility_check",
+    "user_query": "BS Applied Psychology eligibility",
+    "expected_answer": "Eligibility for BS Applied Psychology: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 135,
+    "intent": "department_info",
+    "user_query": "which department offers BS Applied Psychology",
+    "expected_answer": "BS Applied Psychology is offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 136,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Applied Psychology",
+    "expected_answer": "Apply for BS Applied Psychology at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 137,
+    "intent": "program_info",
+    "user_query": "tell me about BS Sociology",
+    "expected_answer": "BS Sociology is a BS (Hons) program offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 138,
+    "intent": "program_info",
+    "user_query": "BS Sociology duration",
+    "expected_answer": "The duration of BS Sociology is 4 Years."
+  },
+  {
+    "id": 139,
+    "intent": "eligibility_check",
+    "user_query": "BS Sociology eligibility",
+    "expected_answer": "Eligibility for BS Sociology: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 140,
+    "intent": "department_info",
+    "user_query": "which department offers BS Sociology",
+    "expected_answer": "BS Sociology is offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 141,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Sociology",
+    "expected_answer": "Apply for BS Sociology at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 142,
+    "intent": "program_info",
+    "user_query": "tell me about BS Sports Science",
+    "expected_answer": "BS Sports Science is a BS (Hons) program offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 143,
+    "intent": "program_info",
+    "user_query": "BS Sports Science duration",
+    "expected_answer": "The duration of BS Sports Science is 4 Years."
+  },
+  {
+    "id": 144,
+    "intent": "eligibility_check",
+    "user_query": "BS Sports Science eligibility",
+    "expected_answer": "Eligibility for BS Sports Science: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 145,
+    "intent": "department_info",
+    "user_query": "which department offers BS Sports Science",
+    "expected_answer": "BS Sports Science is offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 146,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Sports Science",
+    "expected_answer": "Apply for BS Sports Science at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 147,
+    "intent": "program_info",
+    "user_query": "tell me about B.Ed (1.5)",
+    "expected_answer": "B.Ed (1.5) is a B.Ed program offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences. Duration: 1.5 Years. Eligibility: Bachelor's degree (14 years of education)."
+  },
+  {
+    "id": 148,
+    "intent": "program_info",
+    "user_query": "B.Ed (1.5) duration",
+    "expected_answer": "The duration of B.Ed (1.5) is 1.5 Years."
+  },
+  {
+    "id": 149,
+    "intent": "eligibility_check",
+    "user_query": "B.Ed (1.5) eligibility",
+    "expected_answer": "Eligibility for B.Ed (1.5): Bachelor's degree (14 years of education)."
+  },
+  {
+    "id": 150,
+    "intent": "department_info",
+    "user_query": "which department offers B.Ed (1.5)",
+    "expected_answer": "B.Ed (1.5) is offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 151,
+    "intent": "admission_inquiry",
+    "user_query": "admission in B.Ed (1.5)",
+    "expected_answer": "Apply for B.Ed (1.5) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Bachelor's degree (14 years of education)."
+  },
+  {
+    "id": 152,
+    "intent": "program_info",
+    "user_query": "tell me about B.Ed (Hons)",
+    "expected_answer": "B.Ed (Hons) is a B.Ed (Hons) program offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC or equivalent."
+  },
+  {
+    "id": 153,
+    "intent": "program_info",
+    "user_query": "B.Ed (Hons) duration",
+    "expected_answer": "The duration of B.Ed (Hons) is 4 Years."
+  },
+  {
+    "id": 154,
+    "intent": "eligibility_check",
+    "user_query": "B.Ed (Hons) eligibility",
+    "expected_answer": "Eligibility for B.Ed (Hons): Intermediate / HSSC or equivalent."
+  },
+  {
+    "id": 155,
+    "intent": "department_info",
+    "user_query": "which department offers B.Ed (Hons)",
+    "expected_answer": "B.Ed (Hons) is offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 156,
+    "intent": "admission_inquiry",
+    "user_query": "admission in B.Ed (Hons)",
+    "expected_answer": "Apply for B.Ed (Hons) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC or equivalent."
+  },
+  {
+    "id": 157,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (PSYCHOLOGY)",
+    "expected_answer": "POST-ADP (PSYCHOLOGY) is a POST-ADP (2-Year) program offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 158,
+    "intent": "program_info",
+    "user_query": "POST-ADP (PSYCHOLOGY) duration",
+    "expected_answer": "The duration of POST-ADP (PSYCHOLOGY) is 2 Years."
+  },
+  {
+    "id": 159,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (PSYCHOLOGY) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (PSYCHOLOGY): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 160,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (PSYCHOLOGY)",
+    "expected_answer": "POST-ADP (PSYCHOLOGY) is offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 161,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (PSYCHOLOGY)",
+    "expected_answer": "Apply for POST-ADP (PSYCHOLOGY) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 162,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (SPORTS SCIENCE)",
+    "expected_answer": "POST-ADP (SPORTS SCIENCE) is a POST-ADP (2-Year) program offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 163,
+    "intent": "program_info",
+    "user_query": "POST-ADP (SPORTS SCIENCE) duration",
+    "expected_answer": "The duration of POST-ADP (SPORTS SCIENCE) is 2 Years."
+  },
+  {
+    "id": 164,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (SPORTS SCIENCE) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (SPORTS SCIENCE): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 165,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (SPORTS SCIENCE)",
+    "expected_answer": "POST-ADP (SPORTS SCIENCE) is offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 166,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (SPORTS SCIENCE)",
+    "expected_answer": "Apply for POST-ADP (SPORTS SCIENCE) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 167,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (EDUCATION)",
+    "expected_answer": "POST-ADP (EDUCATION) is a POST-ADP (2-Year) program offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 168,
+    "intent": "program_info",
+    "user_query": "POST-ADP (EDUCATION) duration",
+    "expected_answer": "The duration of POST-ADP (EDUCATION) is 2 Years."
+  },
+  {
+    "id": 169,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (EDUCATION) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (EDUCATION): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 170,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (EDUCATION)",
+    "expected_answer": "POST-ADP (EDUCATION) is offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 171,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (EDUCATION)",
+    "expected_answer": "Apply for POST-ADP (EDUCATION) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 172,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (SOCIOLOGY)",
+    "expected_answer": "POST-ADP (SOCIOLOGY) is a POST-ADP (2-Year) program offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 173,
+    "intent": "program_info",
+    "user_query": "POST-ADP (SOCIOLOGY) duration",
+    "expected_answer": "The duration of POST-ADP (SOCIOLOGY) is 2 Years."
+  },
+  {
+    "id": 174,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (SOCIOLOGY) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (SOCIOLOGY): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 175,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (SOCIOLOGY)",
+    "expected_answer": "POST-ADP (SOCIOLOGY) is offered by Department of Behavioral Sciences, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 176,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (SOCIOLOGY)",
+    "expected_answer": "Apply for POST-ADP (SOCIOLOGY) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 177,
+    "intent": "program_info",
+    "user_query": "tell me about BS English",
+    "expected_answer": "BS English is a BS (Hons) program offered by Department of Islamic Studies and Languages, Faculty of Management, Humanities & Social Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 178,
+    "intent": "program_info",
+    "user_query": "BS English duration",
+    "expected_answer": "The duration of BS English is 4 Years."
+  },
+  {
+    "id": 179,
+    "intent": "eligibility_check",
+    "user_query": "BS English eligibility",
+    "expected_answer": "Eligibility for BS English: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 180,
+    "intent": "department_info",
+    "user_query": "which department offers BS English",
+    "expected_answer": "BS English is offered by Department of Islamic Studies and Languages, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 181,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS English",
+    "expected_answer": "Apply for BS English at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 182,
+    "intent": "program_info",
+    "user_query": "tell me about BS Islamic Studies",
+    "expected_answer": "BS Islamic Studies is a BS (Hons) program offered by Department of Islamic Studies and Languages, Faculty of Management, Humanities & Social Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 183,
+    "intent": "program_info",
+    "user_query": "BS Islamic Studies duration",
+    "expected_answer": "The duration of BS Islamic Studies is 4 Years."
+  },
+  {
+    "id": 184,
+    "intent": "eligibility_check",
+    "user_query": "BS Islamic Studies eligibility",
+    "expected_answer": "Eligibility for BS Islamic Studies: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 185,
+    "intent": "department_info",
+    "user_query": "which department offers BS Islamic Studies",
+    "expected_answer": "BS Islamic Studies is offered by Department of Islamic Studies and Languages, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 186,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Islamic Studies",
+    "expected_answer": "Apply for BS Islamic Studies at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 187,
+    "intent": "program_info",
+    "user_query": "tell me about BS Urdu",
+    "expected_answer": "BS Urdu is a BS (Hons) program offered by Department of Islamic Studies and Languages, Faculty of Management, Humanities & Social Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 188,
+    "intent": "program_info",
+    "user_query": "BS Urdu duration",
+    "expected_answer": "The duration of BS Urdu is 4 Years."
+  },
+  {
+    "id": 189,
+    "intent": "eligibility_check",
+    "user_query": "BS Urdu eligibility",
+    "expected_answer": "Eligibility for BS Urdu: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 190,
+    "intent": "department_info",
+    "user_query": "which department offers BS Urdu",
+    "expected_answer": "BS Urdu is offered by Department of Islamic Studies and Languages, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 191,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Urdu",
+    "expected_answer": "Apply for BS Urdu at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 192,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (ENGLISH)",
+    "expected_answer": "POST-ADP (ENGLISH) is a POST-ADP (2-Year) program offered by Department of Islamic Studies and Languages, Faculty of Management, Humanities & Social Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 193,
+    "intent": "program_info",
+    "user_query": "POST-ADP (ENGLISH) duration",
+    "expected_answer": "The duration of POST-ADP (ENGLISH) is 2 Years."
+  },
+  {
+    "id": 194,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (ENGLISH) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (ENGLISH): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 195,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (ENGLISH)",
+    "expected_answer": "POST-ADP (ENGLISH) is offered by Department of Islamic Studies and Languages, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 196,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (ENGLISH)",
+    "expected_answer": "Apply for POST-ADP (ENGLISH) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 197,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (ISLAMIC STUDIES)",
+    "expected_answer": "POST-ADP (ISLAMIC STUDIES) is a POST-ADP (2-Year) program offered by Department of Islamic Studies and Languages, Faculty of Management, Humanities & Social Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 198,
+    "intent": "program_info",
+    "user_query": "POST-ADP (ISLAMIC STUDIES) duration",
+    "expected_answer": "The duration of POST-ADP (ISLAMIC STUDIES) is 2 Years."
+  },
+  {
+    "id": 199,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (ISLAMIC STUDIES) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (ISLAMIC STUDIES): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 200,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (ISLAMIC STUDIES)",
+    "expected_answer": "POST-ADP (ISLAMIC STUDIES) is offered by Department of Islamic Studies and Languages, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 201,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (ISLAMIC STUDIES)",
+    "expected_answer": "Apply for POST-ADP (ISLAMIC STUDIES) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 202,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (URDU)",
+    "expected_answer": "POST-ADP (URDU) is a POST-ADP (2-Year) program offered by Department of Islamic Studies and Languages, Faculty of Management, Humanities & Social Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 203,
+    "intent": "program_info",
+    "user_query": "POST-ADP (URDU) duration",
+    "expected_answer": "The duration of POST-ADP (URDU) is 2 Years."
+  },
+  {
+    "id": 204,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (URDU) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (URDU): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 205,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (URDU)",
+    "expected_answer": "POST-ADP (URDU) is offered by Department of Islamic Studies and Languages, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 206,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (URDU)",
+    "expected_answer": "Apply for POST-ADP (URDU) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 207,
+    "intent": "program_info",
+    "user_query": "tell me about BS International Relations",
+    "expected_answer": "BS International Relations is a BS (Hons) program offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 208,
+    "intent": "program_info",
+    "user_query": "BS International Relations duration",
+    "expected_answer": "The duration of BS International Relations is 4 Years."
+  },
+  {
+    "id": 209,
+    "intent": "eligibility_check",
+    "user_query": "BS International Relations eligibility",
+    "expected_answer": "Eligibility for BS International Relations: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 210,
+    "intent": "department_info",
+    "user_query": "which department offers BS International Relations",
+    "expected_answer": "BS International Relations is offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 211,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS International Relations",
+    "expected_answer": "Apply for BS International Relations at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 212,
+    "intent": "program_info",
+    "user_query": "tell me about BBA",
+    "expected_answer": "BBA is a BS (Hons) program offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 213,
+    "intent": "program_info",
+    "user_query": "BBA duration",
+    "expected_answer": "The duration of BBA is 4 Years."
+  },
+  {
+    "id": 214,
+    "intent": "eligibility_check",
+    "user_query": "BBA eligibility",
+    "expected_answer": "Eligibility for BBA: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 215,
+    "intent": "department_info",
+    "user_query": "which department offers BBA",
+    "expected_answer": "BBA is offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 216,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BBA",
+    "expected_answer": "Apply for BBA at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 217,
+    "intent": "program_info",
+    "user_query": "tell me about BS Economics",
+    "expected_answer": "BS Economics is a BS (Hons) program offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 218,
+    "intent": "program_info",
+    "user_query": "BS Economics duration",
+    "expected_answer": "The duration of BS Economics is 4 Years."
+  },
+  {
+    "id": 219,
+    "intent": "eligibility_check",
+    "user_query": "BS Economics eligibility",
+    "expected_answer": "Eligibility for BS Economics: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 220,
+    "intent": "department_info",
+    "user_query": "which department offers BS Economics",
+    "expected_answer": "BS Economics is offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 221,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Economics",
+    "expected_answer": "Apply for BS Economics at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 222,
+    "intent": "program_info",
+    "user_query": "tell me about BS Public Admin. & Governance",
+    "expected_answer": "BS Public Admin. & Governance is a BS (Hons) program offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 223,
+    "intent": "program_info",
+    "user_query": "BS Public Admin. & Governance duration",
+    "expected_answer": "The duration of BS Public Admin. & Governance is 4 Years."
+  },
+  {
+    "id": 224,
+    "intent": "eligibility_check",
+    "user_query": "BS Public Admin. & Governance eligibility",
+    "expected_answer": "Eligibility for BS Public Admin. & Governance: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 225,
+    "intent": "department_info",
+    "user_query": "which department offers BS Public Admin. & Governance",
+    "expected_answer": "BS Public Admin. & Governance is offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 226,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Public Admin. & Governance",
+    "expected_answer": "Apply for BS Public Admin. & Governance at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 227,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (BBA)",
+    "expected_answer": "POST-ADP (BBA) is a POST-ADP (2-Year) program offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 228,
+    "intent": "program_info",
+    "user_query": "POST-ADP (BBA) duration",
+    "expected_answer": "The duration of POST-ADP (BBA) is 2 Years."
+  },
+  {
+    "id": 229,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (BBA) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (BBA): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 230,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (BBA)",
+    "expected_answer": "POST-ADP (BBA) is offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 231,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (BBA)",
+    "expected_answer": "Apply for POST-ADP (BBA) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 232,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (ECONOMICS)",
+    "expected_answer": "POST-ADP (ECONOMICS) is a POST-ADP (2-Year) program offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 233,
+    "intent": "program_info",
+    "user_query": "POST-ADP (ECONOMICS) duration",
+    "expected_answer": "The duration of POST-ADP (ECONOMICS) is 2 Years."
+  },
+  {
+    "id": 234,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (ECONOMICS) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (ECONOMICS): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 235,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (ECONOMICS)",
+    "expected_answer": "POST-ADP (ECONOMICS) is offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 236,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (ECONOMICS)",
+    "expected_answer": "Apply for POST-ADP (ECONOMICS) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 237,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (INTERNATIONAL RELATIONS)",
+    "expected_answer": "POST-ADP (INTERNATIONAL RELATIONS) is a POST-ADP (2-Year) program offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 238,
+    "intent": "program_info",
+    "user_query": "POST-ADP (INTERNATIONAL RELATIONS) duration",
+    "expected_answer": "The duration of POST-ADP (INTERNATIONAL RELATIONS) is 2 Years."
+  },
+  {
+    "id": 239,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (INTERNATIONAL RELATIONS) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (INTERNATIONAL RELATIONS): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 240,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (INTERNATIONAL RELATIONS)",
+    "expected_answer": "POST-ADP (INTERNATIONAL RELATIONS) is offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 241,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (INTERNATIONAL RELATIONS)",
+    "expected_answer": "Apply for POST-ADP (INTERNATIONAL RELATIONS) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 242,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (PUBLIC ADMINISTRATION)",
+    "expected_answer": "POST-ADP (PUBLIC ADMINISTRATION) is a POST-ADP (2-Year) program offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 243,
+    "intent": "program_info",
+    "user_query": "POST-ADP (PUBLIC ADMINISTRATION) duration",
+    "expected_answer": "The duration of POST-ADP (PUBLIC ADMINISTRATION) is 2 Years."
+  },
+  {
+    "id": 244,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (PUBLIC ADMINISTRATION) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (PUBLIC ADMINISTRATION): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 245,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (PUBLIC ADMINISTRATION)",
+    "expected_answer": "POST-ADP (PUBLIC ADMINISTRATION) is offered by Department of Economics & Business Administration, Faculty of Management, Humanities & Social Sciences."
+  },
+  {
+    "id": 246,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (PUBLIC ADMINISTRATION)",
+    "expected_answer": "Apply for POST-ADP (PUBLIC ADMINISTRATION) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 247,
+    "intent": "program_info",
+    "user_query": "tell me about BS Botany",
+    "expected_answer": "BS Botany is a BS (Hons) program offered by Department of Botany, Faculty of Natural Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 248,
+    "intent": "program_info",
+    "user_query": "BS Botany duration",
+    "expected_answer": "The duration of BS Botany is 4 Years."
+  },
+  {
+    "id": 249,
+    "intent": "eligibility_check",
+    "user_query": "BS Botany eligibility",
+    "expected_answer": "Eligibility for BS Botany: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 250,
+    "intent": "department_info",
+    "user_query": "which department offers BS Botany",
+    "expected_answer": "BS Botany is offered by Department of Botany, Faculty of Natural Sciences."
+  },
+  {
+    "id": 251,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Botany",
+    "expected_answer": "Apply for BS Botany at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 252,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (BOTANY)",
+    "expected_answer": "POST-ADP (BOTANY) is a POST-ADP (2-Year) program offered by Department of Botany, Faculty of Natural Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 253,
+    "intent": "program_info",
+    "user_query": "POST-ADP (BOTANY) duration",
+    "expected_answer": "The duration of POST-ADP (BOTANY) is 2 Years."
+  },
+  {
+    "id": 254,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (BOTANY) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (BOTANY): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 255,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (BOTANY)",
+    "expected_answer": "POST-ADP (BOTANY) is offered by Department of Botany, Faculty of Natural Sciences."
+  },
+  {
+    "id": 256,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (BOTANY)",
+    "expected_answer": "Apply for POST-ADP (BOTANY) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 257,
+    "intent": "program_info",
+    "user_query": "tell me about BS Chemistry",
+    "expected_answer": "BS Chemistry is a BS (Hons) program offered by Department of Chemistry, Faculty of Natural Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 258,
+    "intent": "program_info",
+    "user_query": "BS Chemistry duration",
+    "expected_answer": "The duration of BS Chemistry is 4 Years."
+  },
+  {
+    "id": 259,
+    "intent": "eligibility_check",
+    "user_query": "BS Chemistry eligibility",
+    "expected_answer": "Eligibility for BS Chemistry: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 260,
+    "intent": "department_info",
+    "user_query": "which department offers BS Chemistry",
+    "expected_answer": "BS Chemistry is offered by Department of Chemistry, Faculty of Natural Sciences."
+  },
+  {
+    "id": 261,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Chemistry",
+    "expected_answer": "Apply for BS Chemistry at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 262,
+    "intent": "program_info",
+    "user_query": "tell me about BS Environmental Sciences",
+    "expected_answer": "BS Environmental Sciences is a BS (Hons) program offered by Department of Chemistry, Faculty of Natural Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 263,
+    "intent": "program_info",
+    "user_query": "BS Environmental Sciences duration",
+    "expected_answer": "The duration of BS Environmental Sciences is 4 Years."
+  },
+  {
+    "id": 264,
+    "intent": "eligibility_check",
+    "user_query": "BS Environmental Sciences eligibility",
+    "expected_answer": "Eligibility for BS Environmental Sciences: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 265,
+    "intent": "department_info",
+    "user_query": "which department offers BS Environmental Sciences",
+    "expected_answer": "BS Environmental Sciences is offered by Department of Chemistry, Faculty of Natural Sciences."
+  },
+  {
+    "id": 266,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Environmental Sciences",
+    "expected_answer": "Apply for BS Environmental Sciences at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 267,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (CHEMISTRY)",
+    "expected_answer": "POST-ADP (CHEMISTRY) is a POST-ADP (2-Year) program offered by Department of Chemistry, Faculty of Natural Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 268,
+    "intent": "program_info",
+    "user_query": "POST-ADP (CHEMISTRY) duration",
+    "expected_answer": "The duration of POST-ADP (CHEMISTRY) is 2 Years."
+  },
+  {
+    "id": 269,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (CHEMISTRY) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (CHEMISTRY): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 270,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (CHEMISTRY)",
+    "expected_answer": "POST-ADP (CHEMISTRY) is offered by Department of Chemistry, Faculty of Natural Sciences."
+  },
+  {
+    "id": 271,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (CHEMISTRY)",
+    "expected_answer": "Apply for POST-ADP (CHEMISTRY) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 272,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (ENVIRONMENTAL SCIENCE)",
+    "expected_answer": "POST-ADP (ENVIRONMENTAL SCIENCE) is a POST-ADP (2-Year) program offered by Department of Chemistry, Faculty of Natural Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 273,
+    "intent": "program_info",
+    "user_query": "POST-ADP (ENVIRONMENTAL SCIENCE) duration",
+    "expected_answer": "The duration of POST-ADP (ENVIRONMENTAL SCIENCE) is 2 Years."
+  },
+  {
+    "id": 274,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (ENVIRONMENTAL SCIENCE) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (ENVIRONMENTAL SCIENCE): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 275,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (ENVIRONMENTAL SCIENCE)",
+    "expected_answer": "POST-ADP (ENVIRONMENTAL SCIENCE) is offered by Department of Chemistry, Faculty of Natural Sciences."
+  },
+  {
+    "id": 276,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (ENVIRONMENTAL SCIENCE)",
+    "expected_answer": "Apply for POST-ADP (ENVIRONMENTAL SCIENCE) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 277,
+    "intent": "program_info",
+    "user_query": "tell me about BS Mathematics",
+    "expected_answer": "BS Mathematics is a BS (Hons) program offered by Department of Mathematics, Faculty of Natural Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 278,
+    "intent": "program_info",
+    "user_query": "BS Mathematics duration",
+    "expected_answer": "The duration of BS Mathematics is 4 Years."
+  },
+  {
+    "id": 279,
+    "intent": "eligibility_check",
+    "user_query": "BS Mathematics eligibility",
+    "expected_answer": "Eligibility for BS Mathematics: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 280,
+    "intent": "department_info",
+    "user_query": "which department offers BS Mathematics",
+    "expected_answer": "BS Mathematics is offered by Department of Mathematics, Faculty of Natural Sciences."
+  },
+  {
+    "id": 281,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Mathematics",
+    "expected_answer": "Apply for BS Mathematics at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 282,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (MATHEMATICS)",
+    "expected_answer": "POST-ADP (MATHEMATICS) is a POST-ADP (2-Year) program offered by Department of Mathematics, Faculty of Natural Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 283,
+    "intent": "program_info",
+    "user_query": "POST-ADP (MATHEMATICS) duration",
+    "expected_answer": "The duration of POST-ADP (MATHEMATICS) is 2 Years."
+  },
+  {
+    "id": 284,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (MATHEMATICS) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (MATHEMATICS): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 285,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (MATHEMATICS)",
+    "expected_answer": "POST-ADP (MATHEMATICS) is offered by Department of Mathematics, Faculty of Natural Sciences."
+  },
+  {
+    "id": 286,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (MATHEMATICS)",
+    "expected_answer": "Apply for POST-ADP (MATHEMATICS) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 287,
+    "intent": "program_info",
+    "user_query": "tell me about BS Physics",
+    "expected_answer": "BS Physics is a BS (Hons) program offered by Department of Physics, Faculty of Natural Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 288,
+    "intent": "program_info",
+    "user_query": "BS Physics duration",
+    "expected_answer": "The duration of BS Physics is 4 Years."
+  },
+  {
+    "id": 289,
+    "intent": "eligibility_check",
+    "user_query": "BS Physics eligibility",
+    "expected_answer": "Eligibility for BS Physics: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 290,
+    "intent": "department_info",
+    "user_query": "which department offers BS Physics",
+    "expected_answer": "BS Physics is offered by Department of Physics, Faculty of Natural Sciences."
+  },
+  {
+    "id": 291,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Physics",
+    "expected_answer": "Apply for BS Physics at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 292,
+    "intent": "program_info",
+    "user_query": "tell me about BS Zoology",
+    "expected_answer": "BS Zoology is a BS (Hons) program offered by Department of Zoology, Faculty of Natural Sciences. Duration: 4 Years. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 293,
+    "intent": "program_info",
+    "user_query": "BS Zoology duration",
+    "expected_answer": "The duration of BS Zoology is 4 Years."
+  },
+  {
+    "id": 294,
+    "intent": "eligibility_check",
+    "user_query": "BS Zoology eligibility",
+    "expected_answer": "Eligibility for BS Zoology: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 295,
+    "intent": "department_info",
+    "user_query": "which department offers BS Zoology",
+    "expected_answer": "BS Zoology is offered by Department of Zoology, Faculty of Natural Sciences."
+  },
+  {
+    "id": 296,
+    "intent": "admission_inquiry",
+    "user_query": "admission in BS Zoology",
+    "expected_answer": "Apply for BS Zoology at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: Intermediate / HSSC (12 years of education) or equivalent with relevant subjects."
+  },
+  {
+    "id": 297,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (ZOOLOGY)",
+    "expected_answer": "POST-ADP (ZOOLOGY) is a POST-ADP (2-Year) program offered by Department of Zoology, Faculty of Natural Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 298,
+    "intent": "program_info",
+    "user_query": "POST-ADP (ZOOLOGY) duration",
+    "expected_answer": "The duration of POST-ADP (ZOOLOGY) is 2 Years."
+  },
+  {
+    "id": 299,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (ZOOLOGY) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (ZOOLOGY): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 300,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (ZOOLOGY)",
+    "expected_answer": "POST-ADP (ZOOLOGY) is offered by Department of Zoology, Faculty of Natural Sciences."
+  },
+  {
+    "id": 301,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (ZOOLOGY)",
+    "expected_answer": "Apply for POST-ADP (ZOOLOGY) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 302,
+    "intent": "program_info",
+    "user_query": "tell me about POST-ADP (BIOTECHNOLOGY)",
+    "expected_answer": "POST-ADP (BIOTECHNOLOGY) is a POST-ADP (2-Year) program offered by Department of Biotechnology, Faculty of Natural Sciences. Duration: 2 Years. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 303,
+    "intent": "program_info",
+    "user_query": "POST-ADP (BIOTECHNOLOGY) duration",
+    "expected_answer": "The duration of POST-ADP (BIOTECHNOLOGY) is 2 Years."
+  },
+  {
+    "id": 304,
+    "intent": "eligibility_check",
+    "user_query": "POST-ADP (BIOTECHNOLOGY) eligibility",
+    "expected_answer": "Eligibility for POST-ADP (BIOTECHNOLOGY): ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 305,
+    "intent": "department_info",
+    "user_query": "which department offers POST-ADP (BIOTECHNOLOGY)",
+    "expected_answer": "POST-ADP (BIOTECHNOLOGY) is offered by Department of Biotechnology, Faculty of Natural Sciences."
+  },
+  {
+    "id": 306,
+    "intent": "admission_inquiry",
+    "user_query": "admission in POST-ADP (BIOTECHNOLOGY)",
+    "expected_answer": "Apply for POST-ADP (BIOTECHNOLOGY) at https://ul.edu.pk/admissions. Deadline: 15-07-2026. Eligibility: ADP / 14 years of education in the relevant field."
+  },
+  {
+    "id": 307,
+    "intent": "department_info",
+    "user_query": "about Department of Computer Engineering",
+    "expected_answer": "Department of Computer Engineering is under Faculty of Computing & Engineering. Programs: Check website.."
+  },
+  {
+    "id": 308,
+    "intent": "department_info",
+    "user_query": "Department of Computer Engineering programs",
+    "expected_answer": "Programs: Check website.."
+  },
+  {
+    "id": 309,
+    "intent": "department_info",
+    "user_query": "about Department of Computer Science",
+    "expected_answer": "Department of Computer Science is under Faculty of Computing & Engineering. Programs: BS Computer Science, BSCS - Artificial Intelligence."
+  },
+  {
+    "id": 310,
+    "intent": "department_info",
+    "user_query": "Department of Computer Science programs",
+    "expected_answer": "Programs: BS Computer Science, BSCS - Artificial Intelligence."
+  },
+  {
+    "id": 311,
+    "intent": "department_info",
+    "user_query": "about Department of Information Technology",
+    "expected_answer": "Department of Information Technology is under Faculty of Computing & Engineering. Programs: BSCS - Information Technology, BSCS - Data Science."
+  },
+  {
+    "id": 312,
+    "intent": "department_info",
+    "user_query": "Department of Information Technology programs",
+    "expected_answer": "Programs: BSCS - Information Technology, BSCS - Data Science."
+  },
+  {
+    "id": 313,
+    "intent": "department_info",
+    "user_query": "about E-Rozgaar Program",
+    "expected_answer": "E-Rozgaar Program is under Faculty of Computing & Engineering. Programs: Freelancing & Soft Skills, SEO & Digital Marketing, Graphic Design, YouTube Automation."
+  },
+  {
+    "id": 314,
+    "intent": "department_info",
+    "user_query": "E-Rozgaar Program programs",
+    "expected_answer": "Programs: Freelancing & Soft Skills, SEO & Digital Marketing, Graphic Design, YouTube Automation."
+  },
+  {
+    "id": 315,
+    "intent": "department_info",
+    "user_query": "about Department of Biosciences",
+    "expected_answer": "Department of Biosciences is under Faculty of Veterinary and Animal Sciences. Programs: Check website.."
+  },
+  {
+    "id": 316,
+    "intent": "department_info",
+    "user_query": "Department of Biosciences programs",
+    "expected_answer": "Programs: Check website.."
+  },
+  {
+    "id": 317,
+    "intent": "department_info",
+    "user_query": "about Department of Clinical Sciences",
+    "expected_answer": "Department of Clinical Sciences is under Faculty of Veterinary and Animal Sciences. Programs: Livestock Assistant Diploma."
+  },
+  {
+    "id": 318,
+    "intent": "department_info",
+    "user_query": "Department of Clinical Sciences programs",
+    "expected_answer": "Programs: Livestock Assistant Diploma."
+  },
+  {
+    "id": 319,
+    "intent": "department_info",
+    "user_query": "about Department of Livestock and Poultry Sciences",
+    "expected_answer": "Department of Livestock and Poultry Sciences is under Faculty of Veterinary and Animal Sciences. Programs: BS Poultry Sciences, BS Dairy Technology."
+  },
+  {
+    "id": 320,
+    "intent": "department_info",
+    "user_query": "Department of Livestock and Poultry Sciences programs",
+    "expected_answer": "Programs: BS Poultry Sciences, BS Dairy Technology."
+  },
+  {
+    "id": 321,
+    "intent": "department_info",
+    "user_query": "about Department of Pathobiology",
+    "expected_answer": "Department of Pathobiology is under Faculty of Veterinary and Animal Sciences. Programs: BS Microbiology, POST-ADP (MICROBIOLOGY)."
+  },
+  {
+    "id": 322,
+    "intent": "department_info",
+    "user_query": "Department of Pathobiology programs",
+    "expected_answer": "Programs: BS Microbiology, POST-ADP (MICROBIOLOGY)."
+  },
+  {
+    "id": 323,
+    "intent": "department_info",
+    "user_query": "about Faculty of Agricultural Sciences and Technology",
+    "expected_answer": "Faculty of Agricultural Sciences and Technology is under Faculty of Agricultural Sciences and Technology. Programs: B.Sc. (Hons) Agriculture."
+  },
+  {
+    "id": 324,
+    "intent": "department_info",
+    "user_query": "Faculty of Agricultural Sciences and Technology programs",
+    "expected_answer": "Programs: B.Sc. (Hons) Agriculture."
+  },
+  {
+    "id": 325,
+    "intent": "department_info",
+    "user_query": "about Department of Plant Production & Biotechnology",
+    "expected_answer": "Department of Plant Production & Biotechnology is under Faculty of Agricultural Sciences and Technology. Programs: BS Biotechnology."
+  },
+  {
+    "id": 326,
+    "intent": "department_info",
+    "user_query": "Department of Plant Production & Biotechnology programs",
+    "expected_answer": "Programs: BS Biotechnology."
+  },
+  {
+    "id": 327,
+    "intent": "department_info",
+    "user_query": "about Department of Horticulture & Plant Pathology",
+    "expected_answer": "Department of Horticulture & Plant Pathology is under Faculty of Agricultural Sciences and Technology. Programs: M.Sc. (Hons) Agriculture (Horticulture)."
+  },
+  {
+    "id": 328,
+    "intent": "department_info",
+    "user_query": "Department of Horticulture & Plant Pathology programs",
+    "expected_answer": "Programs: M.Sc. (Hons) Agriculture (Horticulture)."
+  },
+  {
+    "id": 329,
+    "intent": "department_info",
+    "user_query": "about Department of Entomology & Food Science",
+    "expected_answer": "Department of Entomology & Food Science is under Faculty of Agricultural Sciences and Technology. Programs: BS Food Science & Technology."
+  },
+  {
+    "id": 330,
+    "intent": "department_info",
+    "user_query": "Department of Entomology & Food Science programs",
+    "expected_answer": "Programs: BS Food Science & Technology."
+  },
+  {
+    "id": 331,
+    "intent": "department_info",
+    "user_query": "about Department of Behavioral Sciences",
+    "expected_answer": "Department of Behavioral Sciences is under Faculty of Management, Humanities & Social Sciences. Programs: BS Education, BS Applied Psychology, BS Sociology, BS Sports Science, B.Ed (1.5), B.Ed (Hons), POST-ADP (PSYCHOLOGY), POST-ADP (SPORTS SCIENCE), POST-ADP (EDUCATION), POST-ADP (SOCIOLOGY)."
+  },
+  {
+    "id": 332,
+    "intent": "department_info",
+    "user_query": "Department of Behavioral Sciences programs",
+    "expected_answer": "Programs: BS Education, BS Applied Psychology, BS Sociology, BS Sports Science, B.Ed (1.5), B.Ed (Hons), POST-ADP (PSYCHOLOGY), POST-ADP (SPORTS SCIENCE), POST-ADP (EDUCATION), POST-ADP (SOCIOLOGY)."
+  },
+  {
+    "id": 333,
+    "intent": "department_info",
+    "user_query": "about Department of Islamic Studies and Languages",
+    "expected_answer": "Department of Islamic Studies and Languages is under Faculty of Management, Humanities & Social Sciences. Programs: BS English, BS Islamic Studies, BS Urdu, POST-ADP (ENGLISH), POST-ADP (ISLAMIC STUDIES), POST-ADP (URDU)."
+  },
+  {
+    "id": 334,
+    "intent": "department_info",
+    "user_query": "Department of Islamic Studies and Languages programs",
+    "expected_answer": "Programs: BS English, BS Islamic Studies, BS Urdu, POST-ADP (ENGLISH), POST-ADP (ISLAMIC STUDIES), POST-ADP (URDU)."
+  },
+  {
+    "id": 335,
+    "intent": "department_info",
+    "user_query": "about Department of Economics & Business Administration",
+    "expected_answer": "Department of Economics & Business Administration is under Faculty of Management, Humanities & Social Sciences. Programs: BS International Relations, BBA, BS Economics, BS Public Admin. & Governance, POST-ADP (BBA), POST-ADP (ECONOMICS), POST-ADP (INTERNATIONAL RELATIONS), POST-ADP (PUBLIC ADMINISTRATION)."
+  },
+  {
+    "id": 336,
+    "intent": "department_info",
+    "user_query": "Department of Economics & Business Administration programs",
+    "expected_answer": "Programs: BS International Relations, BBA, BS Economics, BS Public Admin. & Governance, POST-ADP (BBA), POST-ADP (ECONOMICS), POST-ADP (INTERNATIONAL RELATIONS), POST-ADP (PUBLIC ADMINISTRATION)."
+  },
+  {
+    "id": 337,
+    "intent": "department_info",
+    "user_query": "about Department of Botany",
+    "expected_answer": "Department of Botany is under Faculty of Natural Sciences. Programs: BS Botany, POST-ADP (BOTANY)."
+  },
+  {
+    "id": 338,
+    "intent": "department_info",
+    "user_query": "Department of Botany programs",
+    "expected_answer": "Programs: BS Botany, POST-ADP (BOTANY)."
+  },
+  {
+    "id": 339,
+    "intent": "department_info",
+    "user_query": "about Department of Chemistry",
+    "expected_answer": "Department of Chemistry is under Faculty of Natural Sciences. Programs: BS Chemistry, BS Environmental Sciences, POST-ADP (CHEMISTRY), POST-ADP (ENVIRONMENTAL SCIENCE)."
+  },
+  {
+    "id": 340,
+    "intent": "department_info",
+    "user_query": "Department of Chemistry programs",
+    "expected_answer": "Programs: BS Chemistry, BS Environmental Sciences, POST-ADP (CHEMISTRY), POST-ADP (ENVIRONMENTAL SCIENCE)."
+  },
+  {
+    "id": 341,
+    "intent": "department_info",
+    "user_query": "about Department of Mathematics",
+    "expected_answer": "Department of Mathematics is under Faculty of Natural Sciences. Programs: BS Mathematics, POST-ADP (MATHEMATICS)."
+  },
+  {
+    "id": 342,
+    "intent": "department_info",
+    "user_query": "Department of Mathematics programs",
+    "expected_answer": "Programs: BS Mathematics, POST-ADP (MATHEMATICS)."
+  },
+  {
+    "id": 343,
+    "intent": "department_info",
+    "user_query": "about Department of Physics",
+    "expected_answer": "Department of Physics is under Faculty of Natural Sciences. Programs: BS Physics."
+  },
+  {
+    "id": 344,
+    "intent": "department_info",
+    "user_query": "Department of Physics programs",
+    "expected_answer": "Programs: BS Physics."
+  },
+  {
+    "id": 345,
+    "intent": "department_info",
+    "user_query": "about Department of Zoology",
+    "expected_answer": "Department of Zoology is under Faculty of Natural Sciences. Programs: BS Zoology, POST-ADP (ZOOLOGY)."
+  },
+  {
+    "id": 346,
+    "intent": "department_info",
+    "user_query": "Department of Zoology programs",
+    "expected_answer": "Programs: BS Zoology, POST-ADP (ZOOLOGY)."
+  },
+  {
+    "id": 347,
+    "intent": "department_info",
+    "user_query": "about Department of Biotechnology",
+    "expected_answer": "Department of Biotechnology is under Faculty of Natural Sciences. Programs: POST-ADP (BIOTECHNOLOGY)."
+  },
+  {
+    "id": 348,
+    "intent": "department_info",
+    "user_query": "Department of Biotechnology programs",
+    "expected_answer": "Programs: POST-ADP (BIOTECHNOLOGY)."
+  },
+  {
+    "id": 349,
+    "intent": "faculty_info",
+    "user_query": "about Faculty of Computing & Engineering",
+    "expected_answer": "Faculty of Computing & Engineering has 4 departments: Department of Computer Engineering, Department of Computer Science, Department of Information Technology, E-Rozgaar Program."
+  },
+  {
+    "id": 350,
+    "intent": "faculty_info",
+    "user_query": "departments in Faculty of Computing & Engineering",
+    "expected_answer": "Departments: Department of Computer Engineering, Department of Computer Science, Department of Information Technology, E-Rozgaar Program."
+  },
+  {
+    "id": 351,
+    "intent": "faculty_info",
+    "user_query": "about Faculty of Veterinary and Animal Sciences",
+    "expected_answer": "Faculty of Veterinary and Animal Sciences has 4 departments: Department of Biosciences, Department of Clinical Sciences, Department of Livestock and Poultry Sciences, Department of Pathobiology."
+  },
+  {
+    "id": 352,
+    "intent": "faculty_info",
+    "user_query": "departments in Faculty of Veterinary and Animal Sciences",
+    "expected_answer": "Departments: Department of Biosciences, Department of Clinical Sciences, Department of Livestock and Poultry Sciences, Department of Pathobiology."
+  },
+  {
+    "id": 353,
+    "intent": "faculty_info",
+    "user_query": "about Faculty of Agricultural Sciences and Technology",
+    "expected_answer": "Faculty of Agricultural Sciences and Technology has 4 departments: Faculty of Agricultural Sciences and Technology, Department of Plant Production & Biotechnology, Department of Horticulture & Plant Pathology, Department of Entomology & Food Science."
+  },
+  {
+    "id": 354,
+    "intent": "faculty_info",
+    "user_query": "departments in Faculty of Agricultural Sciences and Technology",
+    "expected_answer": "Departments: Faculty of Agricultural Sciences and Technology, Department of Plant Production & Biotechnology, Department of Horticulture & Plant Pathology, Department of Entomology & Food Science."
+  },
+  {
+    "id": 355,
+    "intent": "faculty_info",
+    "user_query": "about Faculty of Management, Humanities & Social Sciences",
+    "expected_answer": "Faculty of Management, Humanities & Social Sciences has 3 departments: Department of Behavioral Sciences, Department of Islamic Studies and Languages, Department of Economics & Business Administration."
+  },
+  {
+    "id": 356,
+    "intent": "faculty_info",
+    "user_query": "departments in Faculty of Management, Humanities & Social Sciences",
+    "expected_answer": "Departments: Department of Behavioral Sciences, Department of Islamic Studies and Languages, Department of Economics & Business Administration."
+  },
+  {
+    "id": 357,
+    "intent": "faculty_info",
+    "user_query": "about Faculty of Natural Sciences",
+    "expected_answer": "Faculty of Natural Sciences has 6 departments: Department of Botany, Department of Chemistry, Department of Mathematics, Department of Physics, Department of Zoology, Department of Biotechnology."
+  },
+  {
+    "id": 358,
+    "intent": "faculty_info",
+    "user_query": "departments in Faculty of Natural Sciences",
+    "expected_answer": "Departments: Department of Botany, Department of Chemistry, Department of Mathematics, Department of Physics, Department of Zoology, Department of Biotechnology."
+  }
+]

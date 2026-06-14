@@ -1,0 +1,348 @@
+{
+  "metadata": {
+    "session": "2025",
+    "note": "This fee structure is applicable only to newly admitted students for the session 2025",
+    "source": "University of Layyah Official Fee Structure Session 2025",
+    "last_updated": "2025"
+  },
+  "fee_groups": [
+    {
+      "group_id": "morning_cs_it",
+      "shift": "Morning",
+      "programs": [
+        "BS Computer Science",
+        "BS IT",
+        "BS AI",
+        "BS Data Science",
+        "BBA-IT"
+      ],
+      "aliases": [
+        "bscs", "bs cs", "computer science", "bs computer science",
+        "bsit", "bs it", "information technology", "bs information technology",
+        "bsai", "bs ai", "artificial intelligence", "bs artificial intelligence",
+        "bs data science", "data science", "bsds",
+        "bba-it", "bba it", "bbait"
+      ],
+      "semesters": {
+        "1": 41800,
+        "2": 38900,
+        "3": 42090,
+        "4": 45599,
+        "5": 49459,
+        "6": 53705,
+        "7": 58375,
+        "8": 63513
+      },
+      "total": 393441
+    },
+    {
+      "group_id": "morning_bba_sciences",
+      "shift": "Morning",
+      "programs": [
+        "BBA",
+        "BS Chemistry",
+        "BS Physics",
+        "BS Mathematics",
+        "BS Botany",
+        "BS Zoology",
+        "BS Microbiology",
+        "BS Poultry Science",
+        "BS Environmental Sciences"
+      ],
+      "aliases": [
+        "bba", "business administration",
+        "bs chemistry", "bsc chemistry", "chemistry",
+        "bs physics", "bsc physics", "physics",
+        "bs mathematics", "bs math", "bsc math", "mathematics", "math",
+        "bs botany", "botany",
+        "bs zoology", "zoology",
+        "bs microbiology", "microbiology",
+        "bs poultry science", "poultry science", "poultry",
+        "bs environmental sciences", "bs environmental science", "environmental sciences", "environmental science", "bs env sci"
+      ],
+      "semesters": {
+        "1": 35800,
+        "2": 32300,
+        "3": 34830,
+        "4": 37613,
+        "5": 40674,
+        "6": 44042,
+        "7": 47746,
+        "8": 51820
+      },
+      "total": 324825
+    },
+    {
+      "group_id": "morning_agri_biotech",
+      "shift": "Morning",
+      "programs": [
+        "B.Sc. (Hons) Agriculture",
+        "BS Food Science & Technology",
+        "BS Biotechnology",
+        "BS Public Administration",
+        "BS Botany",
+        "BS Zoology"
+      ],
+      "aliases": [
+        "bsc agriculture", "bs agriculture", "bsc hons agriculture", "b.sc. hons agriculture", "agriculture",
+        "bs food science", "bs food science and technology", "bs food science & technology", "food science", "food technology",
+        "bs biotechnology", "biotechnology", "biotech",
+        "bs public administration", "public administration", "bs pa"
+      ],
+      "semesters": {
+        "1": 35800,
+        "2": 32300,
+        "3": 34830,
+        "4": 37613,
+        "5": 40674,
+        "6": 44042,
+        "7": 47746,
+        "8": 51820
+      },
+      "total": 324825
+    },
+    {
+      "group_id": "morning_social_sciences",
+      "shift": "Morning",
+      "programs": [
+        "BS English",
+        "BS Economics",
+        "BS Psychology",
+        "BS Sociology",
+        "BS Education",
+        "BS Sports Science"
+      ],
+      "aliases": [
+        "bs english", "english",
+        "bs economics", "economics",
+        "bs psychology", "psychology",
+        "bs sociology", "sociology",
+        "bs education", "education", "b.ed",
+        "bs sports science", "sports science", "bs sports"
+      ],
+      "semesters": {
+        "1": 31800,
+        "2": 27900,
+        "3": 29990,
+        "4": 32289,
+        "5": 34818,
+        "6": 37600,
+        "7": 40660,
+        "8": 44026
+      },
+      "total": 279083
+    },
+    {
+      "group_id": "morning_islamic_urdu",
+      "shift": "Morning",
+      "programs": [
+        "BS Islamic Studies",
+        "BS International Relations",
+        "BS Urdu",
+        "B.Ed (Hons)"
+      ],
+      "aliases": [
+        "bs islamic studies", "islamic studies",
+        "bs international relations", "international relations", "bs ir", "ir",
+        "bs urdu", "urdu",
+        "b.ed hons", "b.ed (hons)", "bed hons", "bed"
+      ],
+      "semesters": {
+        "1": 31800,
+        "2": 27900,
+        "3": 29990,
+        "4": 32289,
+        "5": 34818,
+        "6": 37600,
+        "7": 40660,
+        "8": 44026
+      },
+      "total": 279083
+    },
+    {
+      "group_id": "morning_lad",
+      "shift": "Morning",
+      "programs": [
+        "Livestock Assistant Diploma (LAD)"
+      ],
+      "aliases": [
+        "lad", "livestock assistant diploma", "livestock diploma", "livestock"
+      ],
+      "duration_type": "yearly",
+      "years": {
+        "1": 35800,
+        "2": 33400
+      },
+      "total": 69200
+    },
+    {
+      "group_id": "afternoon_cs_it",
+      "shift": "Afternoon",
+      "programs": [
+        "BS Computer Science",
+        "BS IT",
+        "BS AI",
+        "BS Data Science",
+        "BBA-IT"
+      ],
+      "aliases": [
+        "bscs", "bs cs", "computer science", "bs computer science",
+        "bsit", "bs it", "information technology", "bs information technology",
+        "bsai", "bs ai", "artificial intelligence", "bs artificial intelligence",
+        "bs data science", "data science", "bsds",
+        "bba-it", "bba it", "bbait"
+      ],
+      "semesters": {
+        "1": 49800,
+        "2": 47700,
+        "3": 51770,
+        "4": 56247,
+        "5": 61172,
+        "6": 66589,
+        "7": 72548,
+        "8": 79103
+      },
+      "total": 484929
+    },
+    {
+      "group_id": "afternoon_bba_sciences",
+      "shift": "Afternoon",
+      "programs": [
+        "BBA",
+        "BS Chemistry",
+        "BS Physics",
+        "BS Mathematics",
+        "BS Botany",
+        "BS Zoology",
+        "BS Microbiology",
+        "BS Poultry Science"
+      ],
+      "aliases": [
+        "bba", "business administration",
+        "bs chemistry", "bsc chemistry", "chemistry",
+        "bs physics", "bsc physics", "physics",
+        "bs mathematics", "bs math", "bsc math", "mathematics", "math",
+        "bs botany", "botany",
+        "bs zoology", "zoology",
+        "bs microbiology", "microbiology",
+        "bs poultry science", "poultry science", "poultry"
+      ],
+      "semesters": {
+        "1": 44800,
+        "2": 42200,
+        "3": 45720,
+        "4": 49592,
+        "5": 53851,
+        "6": 58536,
+        "7": 63690,
+        "8": 69359
+      },
+      "total": 427748
+    },
+    {
+      "group_id": "afternoon_agri_biotech",
+      "shift": "Afternoon",
+      "programs": [
+        "B.Sc. (Hons) Agriculture",
+        "BS Food Science & Technology",
+        "BS Biotechnology",
+        "BS Public Administration",
+        "BS Botany",
+        "BS Zoology"
+      ],
+      "aliases": [
+        "bsc agriculture", "bs agriculture", "bsc hons agriculture", "b.sc. hons agriculture", "agriculture",
+        "bs food science", "bs food science and technology", "bs food science & technology", "food science", "food technology",
+        "bs biotechnology", "biotechnology", "biotech",
+        "bs public administration", "public administration", "bs pa"
+      ],
+      "semesters": {
+        "1": 44800,
+        "2": 42200,
+        "3": 45720,
+        "4": 49592,
+        "5": 53851,
+        "6": 58536,
+        "7": 63690,
+        "8": 69359
+      },
+      "total": 427748
+    },
+    {
+      "group_id": "afternoon_social_sciences",
+      "shift": "Afternoon",
+      "programs": [
+        "BS English",
+        "BS Economics",
+        "BS Psychology",
+        "BS Sociology",
+        "BS Education",
+        "BS Sports Science"
+      ],
+      "aliases": [
+        "bs english", "english",
+        "bs economics", "economics",
+        "bs psychology", "psychology",
+        "bs sociology", "sociology",
+        "bs education", "education",
+        "bs sports science", "sports science", "bs sports"
+      ],
+      "semesters": {
+        "1": 39800,
+        "2": 36700,
+        "3": 39670,
+        "4": 42937,
+        "5": 46531,
+        "6": 50484,
+        "7": 54832,
+        "8": 59615
+      },
+      "total": 370569
+    },
+    {
+      "group_id": "afternoon_islamic_urdu",
+      "shift": "Afternoon",
+      "programs": [
+        "BS Islamic Studies",
+        "BS International Relations",
+        "BS Urdu",
+        "B.Ed (Hons)",
+        "B.Ed (1.5)"
+      ],
+      "aliases": [
+        "bs islamic studies", "islamic studies",
+        "bs international relations", "international relations", "bs ir", "ir",
+        "bs urdu", "urdu",
+        "b.ed hons", "b.ed (hons)", "bed hons", "bed",
+        "b.ed 1.5", "b.ed (1.5)", "bed 1.5"
+      ],
+      "semesters": {
+        "1": 39800,
+        "2": 36700,
+        "3": 39670,
+        "4": 42937,
+        "5": 46531,
+        "6": 50484,
+        "7": 54832,
+        "8": 59615
+      },
+      "total": 370569
+    },
+    {
+      "group_id": "afternoon_lad",
+      "shift": "Afternoon",
+      "programs": [
+        "Livestock Assistant Diploma (LAD)"
+      ],
+      "aliases": [
+        "lad", "livestock assistant diploma", "livestock diploma", "livestock"
+      ],
+      "duration_type": "yearly",
+      "years": {
+        "1": 42800,
+        "2": 41110
+      },
+      "total": 83910
+    }
+  ]
+}

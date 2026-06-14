@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layyah AI Assistant</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Markdown parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- HTML Sanitization -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.0.5/purify.min.js"></script>
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <button id="new-chat-btn" class="sidebar-btn new-chat-btn">
+                    <i class="fas fa-plus"></i> New chat
+                </button>
+                <div class="search-container" style="margin-top: 15px; position: relative;">
+                    <i class="fas fa-search" style="position: absolute; left: 10px; top: 10px; color: var(--text-muted);"></i>
+                    <input type="text" id="chat-search" placeholder="Search chats..." style="width: 100%; padding: 8px 10px 8px 30px; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-primary); font-family: inherit;">
+                </div>
+            </div>
+            
+            <div class="sidebar-content" id="sidebar-chat-list">
+                <!-- Pinned Chats -->
+                <div class="sidebar-section" id="pinned-chats-section" style="display: none;">
+                    <h4>Pinned</h4>
+                    <ul class="chat-list" id="pinned-chats-list"></ul>
+                </div>
+                <!-- Recent Chats -->
+                <div class="sidebar-section">
+                    <h4>Recent</h4>
+                    <ul class="chat-list" id="recent-chats-list">
+                        <!-- Populated by JS -->
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="sidebar-footer">
+                <div class="sidebar-user-info" id="user-profile-btn" style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <img src="Logo.png" alt="Profile" class="sidebar-logo" id="user-avatar" style="border-radius: 50%;">
+                        <span id="user-name">University of Layyah</span>
+                    </div>
+                    <i class="fas fa-ellipsis-h" style="color: var(--text-muted);"></i>
+                </div>
+                <!-- User dropdown -->
+                <div id="user-dropdown" class="context-menu hidden">
+                    <button id="logout-btn"><i class="fas fa-sign-out-alt"></i> Log out</button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header for Mobile / Utility -->
+            <header class="top-bar">
+                <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div class="model-selector">
+                    <span id="current-chat-title">Layyah AI 1.0</span> <i class="fas fa-chevron-down" style="font-size: 0.8em; margin-left: 5px; color: var(--text-muted)"></i>
+                </div>
+                <div class="header-actions" style="display: flex; gap: 10px;">
+                    <button id="share-chat-btn" class="icon-btn" aria-label="Share chat" style="display: none;">
+                        <i class="fas fa-share-alt"></i> Share
+                    </button>
+                    <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Chat Container -->
+            <div class="chat-wrapper">
+                <!-- Welcome Screen -->
+                <div id="welcome-screen" class="welcome-screen">
+                    <img src="logo.png" alt="University Logo" class="welcome-logo-img">
+                    <h2>How can I help you today?</h2>
+                    
+                    <div class="suggestion-grid">
+                        <button class="suggestion-card" data-query="Tell me about the admission process">
+                            <span class="suggestion-text">Tell me about the admission process</span>
+                            <i class="fas fa-graduation-cap card-icon"></i>
+                        </button>
+                        <button class="suggestion-card" data-query="What programs are offered?">
+                            <span class="suggestion-text">What programs are offered?</span>
+                            <i class="fas fa-book card-icon"></i>
+                        </button>
+                        <button class="suggestion-card" data-query="What is the fee structure?">
+                            <span class="suggestion-text">What is the fee structure?</span>
+                            <i class="fas fa-wallet card-icon"></i>
+                        </button>
+                        <button class="suggestion-card" data-query="Tell me about scholarships">
+                            <span class="suggestion-text">Tell me about scholarships</span>
+                            <i class="fas fa-award card-icon"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Chat History -->
+                <div id="chat-history" class="chat-history hidden">
+                    <!-- Messages will be injected here -->
+                </div>
+                
+                <!-- Typing Indicator (Hidden by default) -->
+                <div id="typing-indicator" class="typing-indicator hidden">
+                    <div class="message-wrapper assistant">
+                        <div class="avatar"><i class="fas fa-robot"></i></div>
+                        <div class="message-content">
+                            <div class="typing-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Spacer -->
+                <div class="scroll-spacer"></div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="input-box-wrapper">
+                    <button id="voice-btn" class="input-action-btn voice-btn" title="Voice Input">
+                        <i class="fas fa-microphone"></i>
+                    </button>
+                    <textarea id="chat-input" placeholder="Message Layyah AI..." rows="1"></textarea>
+                    <button id="send-btn" class="input-action-btn send-btn" disabled>
+                        <i class="fas fa-arrow-up"></i>
+                    </button>
+                </div>
+                <div class="disclaimer">
+                    Layyah AI can make mistakes. Verify important information on <a href="https://ul.edu.pk" target="_blank">ul.edu.pk</a>.
+                </div>
+            </div>
+        </main>
+        
+        <!-- Share Modal -->
+        <div id="share-modal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Share link to Chat</h3>
+                    <button class="close-modal"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="modal-body">
+                    <p>Anyone with the URL will be able to view the shared chat.</p>
+                    <div class="share-link-box">
+                        <input type="text" id="share-url-input" readonly>
+                        <button id="copy-link-btn" class="primary-btn">Copy Link</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/auth.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/voice.js"></script>
+    <script src="js/chat.js"></script>
+    <script src="js/suggestions.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

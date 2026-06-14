@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "source": "University of Layyah Official Eligibility Criteria",
+    "note": "The university reserves the right to change the eligibility criteria according to HEC and departmental policies.",
+    "last_updated": "2025"
+  },
+  "program_groups": [
+    {
+      "group_id": "bs_4_years_sciences_it",
+      "category": "BS (4-Years) Programs",
+      "programs": [
+        "BS Computer Science",
+        "BS Artificial Intelligence",
+        "BS Data Science",
+        "BS Information Technology",
+        "BS Chemistry",
+        "BS Zoology",
+        "BS Botany",
+        "BS Poultry Science",
+        "BS Microbiology",
+        "BS Biotechnology",
+        "BS Food Science & Technology",
+        "B.Sc. (Hons) Agriculture",
+        "BS Environmental Sciences",
+        "BS Mathematics"
+      ],
+      "aliases": [
+        "bscs", "bs cs", "computer science",
+        "bs artificial intelligence", "bs ai", "artificial intelligence",
+        "bs data science", "bs ds", "data science",
+        "bs information technology", "bs it", "information technology",
+        "bs chemistry", "chemistry",
+        "bs zoology", "zoology",
+        "bs botany", "botany",
+        "bs poultry science", "poultry science", "poultry",
+        "bs microbiology", "microbiology",
+        "bs biotechnology", "biotechnology", "biotech",
+        "bs food science & technology", "food science", "food technology", "bs food science",
+        "b.sc. (hons) agriculture", "bsc agriculture", "bs agriculture", "agriculture",
+        "bs environmental sciences", "environmental sciences", "environmental science",
+        "bs mathematics", "bs math", "mathematics", "math"
+      ],
+      "eligibility": "F.Sc. or Equivalent with at least 50% marks\nMerit Calculation Formula (30% Matric + 70% Intermediate Weightage)"
+    },
+    {
+      "group_id": "bs_4_years_arts_business",
+      "category": "BS (4-Years) Programs",
+      "programs": [
+        "BS Physics",
+        "BBA",
+        "BBA-IT",
+        "BS English",
+        "BS Education",
+        "BS Islamic Studies",
+        "BS International Relations",
+        "BS Urdu",
+        "BS Psychology",
+        "BS Sociology",
+        "BS Sports Science",
+        "BS Economics",
+        "BS Public Administration",
+        "B.Ed (Hons)"
+      ],
+      "aliases": [
+        "bs physics", "physics",
+        "bba", "business administration",
+        "bba-it", "bba it",
+        "bs english", "english",
+        "bs education", "education",
+        "bs islamic studies", "islamic studies",
+        "bs international relations", "international relations", "ir", "bs ir",
+        "bs urdu", "urdu",
+        "bs psychology", "psychology",
+        "bs sociology", "sociology",
+        "bs sports science", "sports science", "sports",
+        "bs economics", "economics",
+        "bs public administration", "public administration", "pa", "bs pa",
+        "b.ed (hons)", "b.ed hons", "bed"
+      ],
+      "eligibility": "Intermediate or Equivalent with at least 45% marks\nMerit Calculation Formula (30% Matric + 70% Intermediate Weightage)"
+    },
+    {
+      "group_id": "bs_hons_2_years_5th_sem",
+      "category": "BS (Hons) 2-Years (5th Semester)",
+      "programs": [
+        "BBA (5th Semester)",
+        "BS English (5th Semester)",
+        "BS Education (5th Semester)",
+        "BS Islamic Studies (5th Semester)",
+        "BS International Relations (5th Semester)",
+        "BS Urdu (5th Semester)",
+        "BS Psychology (5th Semester)",
+        "BS Sociology (5th Semester)",
+        "BS Sports Science (5th Semester)",
+        "BS Economics (5th Semester)",
+        "BS Public Administration (5th Semester)",
+        "BS Chemistry (5th Semester)",
+        "BS Zoology (5th Semester)",
+        "BS Botany (5th Semester)",
+        "BS Microbiology (5th Semester)",
+        "BS Biotechnology (5th Semester)",
+        "BS Environmental Sciences (5th Semester)",
+        "BS Mathematics (5th Semester)"
+      ],
+      "aliases": [
+        "bba 5th semester", "bba 5th",
+        "bs english 5th semester", "english 5th",
+        "bs education 5th semester", "education 5th",
+        "bs islamic studies 5th semester", "islamic studies 5th",
+        "bs international relations 5th semester", "international relations 5th", "ir 5th",
+        "bs urdu 5th semester", "urdu 5th",
+        "bs psychology 5th semester", "psychology 5th",
+        "bs sociology 5th semester", "sociology 5th",
+        "bs sports science 5th semester", "sports science 5th",
+        "bs economics 5th semester", "economics 5th",
+        "bs public administration 5th semester", "public administration 5th",
+        "bs chemistry 5th semester", "chemistry 5th",
+        "bs zoology 5th semester", "zoology 5th",
+        "bs botany 5th semester", "botany 5th",
+        "bs microbiology 5th semester", "microbiology 5th",
+        "bs biotechnology 5th semester", "biotechnology 5th",
+        "bs environmental sciences 5th semester", "environmental sciences 5th",
+        "bs mathematics 5th semester", "mathematics 5th", "math 5th",
+        "5th semester"
+      ],
+      "eligibility": "ADA/ADS or Equivalent with at least 45% marks"
+    },
+    {
+      "group_id": "b_ed_1_5_years",
+      "category": "B.Ed 1.5-Years",
+      "programs": [
+        "B.Ed (1.5)"
+      ],
+      "aliases": [
+        "b.ed 1.5", "b.ed (1.5)", "bed 1.5"
+      ],
+      "eligibility": "BS (Hons)/Master or Equivalent with at least 45% marks"
+    },
+    {
+      "group_id": "lad",
+      "category": "Livestock Assistant Diploma – 2 Years",
+      "programs": [
+        "Livestock Assistant Diploma (LAD)"
+      ],
+      "aliases": [
+        "lad", "livestock assistant diploma", "livestock diploma", "livestock"
+      ],
+      "eligibility": "Matric or Equivalent with Science, at least 45% marks"
+    }
+  ]
+}

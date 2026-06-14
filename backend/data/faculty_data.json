@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "source": "University of Layyah Official Faculty Directory",
+    "last_updated": "2025"
+  },
+  "departments": [
+    {
+      "department_id": "computer_engineering",
+      "department_name": "Department of Computer Engineering",
+      "aliases": [
+        "computer engineering",
+        "ce",
+        "computer engineering department",
+        "dce",
+        "faculty of computer engineering",
+        "computer engineering teachers",
+        "computer engineering faculty",
+        "computer engineering staff",
+        "engineering",
+        "engineering faculty",
+        "faculty of engineering",
+        "dean of engineering",
+        "dean of engineering faculty"
+      ],
+      "faculty": [
+        {
+          "name": "Professor Muhammad Amjad",
+          "designation": "Dean, Faculty of Engineering",
+          "qualification": "",
+          "role": "Dean",
+          "url": "https://iub.edu.pk/author/Muhammad.Amjad"
+        },
+        {
+          "name": "Engr. Dr. Muhammad Faheem Khalil Paracha",
+          "designation": "Lecturer",
+          "qualification": "PhD",
+          "role": "Incharge Computer Engineering Program",
+          "url": "https://dce.ul.edu.pk/faheem-profile.html"
+        },
+        {
+          "name": "Engr. Ghulam Qadir",
+          "designation": "Lecturer",
+          "qualification": "MS Software Engineering",
+          "role": "Lecturer",
+          "url": "https://dce.ul.edu.pk/ghulam-profile.html"
+        },
+        {
+          "name": "Engr. Faria Malik",
+          "designation": "Lecturer",
+          "qualification": "MS Computer Engineering",
+          "role": "Lecturer",
+          "url": "https://dce.ul.edu.pk/faria-profile.html"
+        },
+        {
+          "name": "Engr. Amjad Riaz",
+          "designation": "Lecturer",
+          "qualification": "MS Electrical Engineering \u2013 Telecommunication & Networks",
+          "role": "Lecturer",
+          "url": "https://dce.ul.edu.pk/amjad-profile.html"
+        },
+        {
+          "name": "Engr. Rameez Farooq",
+          "designation": "Lecturer",
+          "qualification": "MSc Computer System Engineering",
+          "role": "Lecturer",
+          "url": "https://dce.ul.edu.pk/rameez-profile.html"
+        },
+        {
+          "name": "Engr. Muhammad Bilal",
+          "designation": "Lecturer",
+          "qualification": "MS Computer Engineering",
+          "role": "Lecturer",
+          "url": "https://dce.ul.edu.pk/bilal-profile.html"
+        }
+      ]
+    }
+  ]
+}

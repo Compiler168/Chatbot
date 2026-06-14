@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "source": "University of Layyah Scholarships Office",
+    "last_updated": "2025"
+  },
+  "available_scholarships": [
+    "Merit-Based Scholarships",
+    "Need-Based Financial Aid",
+    "Ehsaas Undergraduate Scholarship",
+    "Punjab Educational Endowment Fund (PEEF)",
+    "Orphan/Disabled Student Scholarships",
+    "Minority Student Scholarships",
+    "Faculty/Staff Children Concessions"
+  ],
+  "how_to_apply": [
+    "Students must submit required documents to the Scholarships & Financial Aid Office.",
+    "Scholarship announcements are published via the university notice board and official website.",
+    "Each scholarship has its own eligibility criteria and deadlines.",
+    "Students must ensure timely submission of applications.",
+    "Awareness seminars and guidance sessions are also conducted to assist students."
+  ],
+  "contact": {
+    "email": "scholarships@ul.edu.pk",
+    "phone": "+92-0606-920240",
+    "office_hours": "Monday to Friday, 9:00 AM - 4:00 PM"
+  }
+}
